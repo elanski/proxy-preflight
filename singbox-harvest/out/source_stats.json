@@ -194,15 +194,10 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt": {
-    "checked": 48,
-    "alive": 43,
+    "checked": 50,
+    "alive": 45,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 3,
         "alive": 3,
@@ -247,14 +242,19 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt": {
-    "checked": 10,
+    "checked": 11,
     "alive": 4,
     "fail_runs": 0,
     "history": [
@@ -292,15 +292,20 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-29T20:52:38.719406+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 0,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T20:52:38.719406+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt": {
-    "checked": 15,
-    "alive": 8,
+    "checked": 16,
+    "alive": 9,
     "fail_runs": 0,
     "history": [
       {
@@ -337,9 +342,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -394,15 +404,10 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Nexuspt753/GitHub-Sub-Scanner/HEAD/subs/all.txt": {
-    "checked": 25,
-    "alive": 15,
+    "checked": 27,
+    "alive": 16,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-19T03:58:45.667181+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -447,9 +452,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -484,15 +494,10 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/RichTiTAN/V2rayTested/HEAD/working_configs.txt": {
-    "checked": 30,
-    "alive": 29,
+    "checked": 33,
+    "alive": 31,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 3,
-        "alive": 3,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -537,9 +542,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 3,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -592,15 +602,10 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/HEAD/Countries/Russia.txt": {
-    "checked": 35,
-    "alive": 30,
+    "checked": 36,
+    "alive": 31,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -645,9 +650,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -727,15 +737,10 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Darmioniks/proxy-and-vless-collector/HEAD/vless_filtered.txt": {
-    "checked": 52,
-    "alive": 47,
+    "checked": 53,
+    "alive": 48,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 3,
         "alive": 2,
@@ -780,9 +785,14 @@
         "checked": 4,
         "alive": 4,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -848,8 +858,8 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "https://github.com/4n0nymou3/multi-proxy-config-fetcher/raw/main/configs/proxy_configs.txt": {
-    "checked": 13,
-    "alive": 5,
+    "checked": 14,
+    "alive": 6,
     "fail_runs": 0,
     "history": [
       {
@@ -866,22 +876,22 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/base64/vless.txt": {
-    "checked": 39,
-    "alive": 31,
+    "checked": 41,
+    "alive": 33,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-24T22:48:09.292207+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -926,9 +936,14 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -991,15 +1006,10 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/fifthidea/sub/HEAD/channels/ConfigsHUB.txt": {
-    "checked": 36,
-    "alive": 25,
+    "checked": 39,
+    "alive": 28,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 2,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -1044,15 +1054,20 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 3,
+        "alive": 3,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/fifthidea/sub/HEAD/channels/vpnfreev2rayconfig.txt": {
-    "checked": 22,
-    "alive": 9,
+    "checked": 23,
+    "alive": 10,
     "fail_runs": 0,
     "history": [
       {
@@ -1099,9 +1114,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -1181,15 +1201,10 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/fifthidea/sub/HEAD/channels/NamiraConfigs.txt": {
-    "checked": 34,
-    "alive": 26,
+    "checked": 37,
+    "alive": 29,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-24T10:15:56.845631+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -1234,9 +1249,14 @@
         "checked": 4,
         "alive": 4,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 3,
+        "alive": 3,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -1301,8 +1321,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/HEAD/all/configs.txt": {
-    "checked": 15,
-    "alive": 3,
+    "checked": 18,
+    "alive": 6,
     "fail_runs": 0,
     "history": [
       {
@@ -1324,22 +1344,22 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 3,
+        "alive": 3,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/HamoonSoleimani/Pr0xySh4rk/HEAD/Pr0xySh4rk_SubBase64.txt": {
-    "checked": 54,
-    "alive": 50,
+    "checked": 56,
+    "alive": 52,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 2,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 3,
         "alive": 3,
@@ -1384,9 +1404,14 @@
         "checked": 4,
         "alive": 4,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -1469,15 +1494,10 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/mixed_iran.txt": {
-    "checked": 43,
-    "alive": 31,
+    "checked": 44,
+    "alive": 32,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 2,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 3,
         "alive": 1,
@@ -1522,9 +1542,14 @@
         "checked": 4,
         "alive": 4,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -1554,15 +1579,10 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/HEAD/main/mix.txt": {
-    "checked": 24,
-    "alive": 12,
+    "checked": 25,
+    "alive": 13,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-19T03:58:45.667181+00:00"
-      },
       {
         "checked": 1,
         "alive": 0,
@@ -1607,9 +1627,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -1632,8 +1657,8 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "https://raw.githubusercontent.com/kasesm/Free-Config/main/all_raw.txt": {
-    "checked": 23,
-    "alive": 12,
+    "checked": 24,
+    "alive": 13,
     "fail_runs": 0,
     "history": [
       {
@@ -1675,15 +1700,20 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-28T20:26:40.289508+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-28T20:26:40.289508+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/HEAD/data/githubmirror/clean/ss.txt": {
-    "checked": 19,
-    "alive": 7,
+    "checked": 20,
+    "alive": 8,
     "fail_runs": 0,
     "history": [
       {
@@ -1725,22 +1755,22 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/configtg.txt": {
-    "checked": 31,
-    "alive": 23,
+    "checked": 32,
+    "alive": 24,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 3,
-        "alive": 3,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -1785,22 +1815,22 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/lm705/vair/HEAD/all_alive.txt": {
-    "checked": 25,
-    "alive": 14,
+    "checked": 26,
+    "alive": 15,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 8,
-        "alive": 1,
-        "date": "2026-11-18T19:47:21.208441+00:00"
-      },
       {
         "checked": 4,
         "alive": 1,
@@ -1845,9 +1875,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -2162,8 +2197,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/luckylukam/tel-fetch1/HEAD/output/configs_untested.txt": {
-    "checked": 18,
-    "alive": 7,
+    "checked": 20,
+    "alive": 9,
     "fail_runs": 0,
     "history": [
       {
@@ -2205,22 +2240,22 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/mani-moh/pattn/HEAD/subs/all.txt": {
-    "checked": 53,
-    "alive": 40,
+    "checked": 55,
+    "alive": 42,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 3,
-        "alive": 3,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -2265,9 +2300,14 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -2290,8 +2330,8 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "https://raw.githubusercontent.com/fifthidea/sub/HEAD/channels/TheFreeConfigs.txt": {
-    "checked": 20,
-    "alive": 6,
+    "checked": 21,
+    "alive": 7,
     "fail_runs": 0,
     "history": [
       {
@@ -2338,15 +2378,20 @@
         "checked": 1,
         "alive": 0,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/mani-moh/pattn/HEAD/subs/categories/reality.txt": {
-    "checked": 20,
-    "alive": 8,
+    "checked": 22,
+    "alive": 10,
     "fail_runs": 0,
     "history": [
       {
@@ -2383,22 +2428,22 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/miraali1372/mirsub/HEAD/subscription_b64.txt": {
-    "checked": 56,
-    "alive": 47,
+    "checked": 57,
+    "alive": 48,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 4,
-        "alive": 4,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -2443,9 +2488,14 @@
         "checked": 4,
         "alive": 4,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -2498,8 +2548,8 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "https://raw.githubusercontent.com/nikita29a/FreeProxyList/main/mirror/1.txt": {
-    "checked": 19,
-    "alive": 11,
+    "checked": 20,
+    "alive": 12,
     "fail_runs": 0,
     "history": [
       {
@@ -2541,22 +2591,22 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt": {
-    "checked": 17,
-    "alive": 9,
+    "checked": 18,
+    "alive": 10,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 5,
-        "alive": 0,
-        "date": "2026-11-18T19:47:21.208441+00:00"
-      },
       {
         "checked": 1,
         "alive": 0,
@@ -2601,9 +2651,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -2708,15 +2763,10 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/miladtahanian/Config-Collector/HEAD/mixed_iran.txt": {
-    "checked": 23,
-    "alive": 13,
+    "checked": 24,
+    "alive": 14,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 4,
-        "alive": 1,
-        "date": "2026-11-18T20:22:36.066990+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -2761,9 +2811,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -2804,15 +2859,10 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "https://raw.githubusercontent.com/noahclanman/free-xray-gcp/HEAD/output/all/configs.txt": {
-    "checked": 37,
+    "checked": 38,
     "alive": 30,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 2,
-        "date": "2026-11-25T08:58:42.310549+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -2857,22 +2907,22 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 0,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/vless.txt": {
-    "checked": 26,
-    "alive": 18,
+    "checked": 27,
+    "alive": 19,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 4,
-        "alive": 2,
-        "date": "2026-11-18T20:22:36.066990+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -2917,9 +2967,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -2949,15 +3004,10 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt": {
-    "checked": 23,
-    "alive": 11,
+    "checked": 25,
+    "alive": 13,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-23T13:34:24.094317+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -3002,22 +3052,22 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri": {
-    "checked": 38,
-    "alive": 28,
+    "checked": 39,
+    "alive": 29,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 2,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -3062,22 +3112,22 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/HEAD/configs/all.txt": {
-    "checked": 25,
-    "alive": 20,
+    "checked": 27,
+    "alive": 22,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 0,
-        "date": "2026-11-24T00:17:49.489081+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -3122,9 +3172,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -3334,7 +3389,7 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/mani-moh/pattn/HEAD/subs/categories/confighub.txt": {
-    "checked": 12,
+    "checked": 13,
     "alive": 3,
     "fail_runs": 0,
     "history": [
@@ -3347,9 +3402,16 @@
         "checked": 4,
         "alive": 3,
         "date": "2026-11-18T20:22:36.066990+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 0,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-18T20:22:36.066990+00:00"
+    "updated": "2026-12-01T16:11:59.432652+00:00",
+    "parse_errors": 0,
+    "parser_gap": false
   },
   "https://raw.githubusercontent.com/mani-moh/pattn/HEAD/subs/categories/iran-optimized.txt": {
     "checked": 23,
@@ -3522,7 +3584,7 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/all_configs.txt": {
-    "checked": 14,
+    "checked": 15,
     "alive": 4,
     "fail_runs": 0,
     "history": [
@@ -3545,9 +3607,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-26T21:55:42.933948+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 0,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-26T21:55:42.933948+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -3680,15 +3747,10 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "http://livpn.atwebpages.com/sub.php?token=c829c20769d2112b": {
-    "checked": 21,
+    "checked": 22,
     "alive": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 0,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 1,
         "alive": 0,
@@ -3733,9 +3795,14 @@
         "checked": 1,
         "alive": 0,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 0,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -3753,8 +3820,8 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "http://www.xrayvip.com/free.txt": {
-    "checked": 16,
-    "alive": 15,
+    "checked": 20,
+    "alive": 19,
     "fail_runs": 0,
     "history": [
       {
@@ -3786,9 +3853,14 @@
         "checked": 1,
         "alive": 0,
         "date": "2026-11-28T20:26:40.289508+00:00"
+      },
+      {
+        "checked": 4,
+        "alive": 4,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-28T20:26:40.289508+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -3981,15 +4053,10 @@
     "parser_gap": false
   },
   "https://etoneya.su/1": {
-    "checked": 22,
-    "alive": 19,
+    "checked": 23,
+    "alive": 20,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-24T10:15:56.845631+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -4034,9 +4101,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -4226,15 +4298,10 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "https://leidahub.top/v2ray.txt": {
-    "checked": 49,
-    "alive": 49,
+    "checked": 53,
+    "alive": 53,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 3,
-        "alive": 3,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -4279,9 +4346,14 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 4,
+        "alive": 4,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -4346,15 +4418,10 @@
     "parser_gap": false
   },
   "https://limilco.github.io/v2r/sub/3.txt": {
-    "checked": 19,
-    "alive": 14,
+    "checked": 21,
+    "alive": 16,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-19T03:58:45.667181+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -4399,9 +4466,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -4466,15 +4538,10 @@
     "parser_gap": false
   },
   "https://limilco.github.io/v2r/sub/5.txt": {
-    "checked": 17,
-    "alive": 12,
+    "checked": 18,
+    "alive": 13,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 0,
-        "date": "2026-11-24T10:15:56.845631+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -4519,9 +4586,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-29T20:52:38.719406+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T20:52:38.719406+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -4539,15 +4611,10 @@
     "updated": "2026-11-18T20:22:36.066990+00:00"
   },
   "https://proxypool1999.banyunxiaoxi.icu/clash/proxies": {
-    "checked": 54,
-    "alive": 53,
+    "checked": 58,
+    "alive": 57,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 3,
-        "alive": 3,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 4,
         "alive": 3,
@@ -4592,9 +4659,14 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 4,
+        "alive": 4,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -4659,8 +4731,8 @@
     "parser_gap": false
   },
   "https://pusheen-feed-gateway.mahankenway.workers.dev/resilient.txt": {
-    "checked": 7,
-    "alive": 3,
+    "checked": 8,
+    "alive": 4,
     "fail_runs": 0,
     "history": [
       {
@@ -4677,9 +4749,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -4714,8 +4791,8 @@
     "parser_gap": false
   },
   "https://raw.githack.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta6.txt": {
-    "checked": 11,
-    "alive": 11,
+    "checked": 13,
+    "alive": 12,
     "fail_runs": 0,
     "history": [
       {
@@ -4742,9 +4819,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-29T20:52:38.719406+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T20:52:38.719406+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -4904,8 +4986,8 @@
     "parser_gap": false
   },
   "https://raw.githack.com/igareck/vpn-configs-for-russia/main/Export/v2rayN_PC/WHITE-CIDR-RU-all-v2rayN.txt": {
-    "checked": 14,
-    "alive": 10,
+    "checked": 15,
+    "alive": 11,
     "fail_runs": 0,
     "history": [
       {
@@ -4947,15 +5029,20 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githack.com/igareck/vpn-configs-for-russia/main/Export/v2rayN_PC/WHITE-SNI-RU-all-v2rayN.txt": {
-    "checked": 11,
-    "alive": 11,
+    "checked": 12,
+    "alive": 12,
     "fail_runs": 0,
     "history": [
       {
@@ -5002,22 +5089,22 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://raw.githack.com/indelingDanil/MyAppVPN-subs/output/vless.txt": {
-    "checked": 53,
-    "alive": 46,
+    "checked": 55,
+    "alive": 47,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 3,
-        "alive": 3,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -5062,9 +5149,14 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -5147,8 +5239,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/barry-far/v2ray-config/main/All_Configs_Sub.txt": {
-    "checked": 11,
-    "alive": 8,
+    "checked": 12,
+    "alive": 9,
     "fail_runs": 0,
     "history": [
       {
@@ -5175,9 +5267,14 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-11-27T08:58:25.932505+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-27T08:58:25.932505+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -5381,15 +5478,10 @@
     "parser_gap": false
   },
   "https://robin.victoriacross.ir": {
-    "checked": 22,
-    "alive": 21,
+    "checked": 23,
+    "alive": 22,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-24T00:17:49.489081+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -5434,15 +5526,20 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://s3c3.001.gpucloud.ru/wlr/merged.txt": {
-    "checked": 12,
-    "alive": 7,
+    "checked": 14,
+    "alive": 8,
     "fail_runs": 0,
     "history": [
       {
@@ -5479,9 +5576,14 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-11-29T20:52:38.719406+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T20:52:38.719406+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -5691,15 +5793,10 @@
     "parser_gap": false
   },
   "https://vless.svinakraft.workers.dev/Top500.txt": {
-    "checked": 19,
-    "alive": 16,
+    "checked": 20,
+    "alive": 17,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 4,
-        "alive": 1,
-        "date": "2026-11-18T20:22:36.066990+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -5744,9 +5841,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -5846,7 +5948,7 @@
     "parser_gap": false
   },
   "https://vless.svinakraft.workers.dev/trojan.txt": {
-    "checked": 12,
+    "checked": 13,
     "alive": 8,
     "fail_runs": 0,
     "history": [
@@ -5879,22 +5981,22 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-27T08:58:25.932505+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 0,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-27T08:58:25.932505+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
   "https://vless.svinakraft.workers.dev/vless.txt": {
-    "checked": 30,
-    "alive": 28,
+    "checked": 32,
+    "alive": 29,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -5939,9 +6041,14 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parse_errors": 0,
     "parser_gap": false
   },
@@ -6069,16 +6176,11 @@
     "parser_gap": false
   },
   "https://raw.githack.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": {
-    "checked": 26,
-    "alive": 26,
+    "checked": 28,
+    "alive": 27,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-23T13:34:24.094317+00:00"
-      },
       {
         "checked": 3,
         "alive": 3,
@@ -6123,9 +6225,14 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-11-29T20:52:38.719406+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T20:52:38.719406+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githack.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt": {
@@ -6179,16 +6286,11 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_bl.txt": {
-    "checked": 30,
-    "alive": 29,
+    "checked": 33,
+    "alive": 32,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 1,
-        "date": "2026-11-24T00:17:49.489081+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -6233,22 +6335,22 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 3,
+        "alive": 3,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_bs.txt": {
-    "checked": 15,
-    "alive": 14,
+    "checked": 16,
+    "alive": 15,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-24T00:17:49.489081+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -6293,9 +6395,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-country/United_States.txt": {
@@ -6319,8 +6426,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/a11": {
-    "checked": 12,
-    "alive": 12,
+    "checked": 13,
+    "alive": 13,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -6353,22 +6460,22 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-11-26T21:55:42.933948+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-26T21:55:42.933948+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_servers.txt": {
-    "checked": 22,
-    "alive": 22,
+    "checked": 23,
+    "alive": 23,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 2,
-        "date": "2026-11-19T03:58:45.667181+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -6413,14 +6520,19 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub.txt": {
-    "checked": 15,
-    "alive": 15,
+    "checked": 17,
+    "alive": 17,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -6463,14 +6575,19 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Original-Configs.txt": {
-    "checked": 5,
-    "alive": 5,
+    "checked": 6,
+    "alive": 6,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -6488,9 +6605,14 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Shayanthn/V2ray-Tester-Pro/main/working_configs.json": {
@@ -6539,8 +6661,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt": {
-    "checked": 6,
-    "alive": 6,
+    "checked": 7,
+    "alive": 7,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -6568,9 +6690,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-29T20:52:38.719406+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T20:52:38.719406+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/URI.yml": {
@@ -6829,16 +6956,11 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all.txt": {
-    "checked": 21,
-    "alive": 21,
+    "checked": 23,
+    "alive": 23,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 2,
-        "date": "2026-11-24T10:15:56.845631+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -6883,14 +7005,19 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light.txt": {
-    "checked": 15,
-    "alive": 14,
+    "checked": 16,
+    "alive": 15,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -6928,9 +7055,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/rtwo2/FastNodes/main/sub/verified.txt": {
@@ -7034,16 +7166,11 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/hysteria2.txt": {
-    "checked": 30,
-    "alive": 30,
+    "checked": 32,
+    "alive": 32,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 3,
-        "alive": 3,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -7088,14 +7215,19 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/podpiska.txt": {
-    "checked": 2,
-    "alive": 2,
+    "checked": 3,
+    "alive": 3,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -7108,9 +7240,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-29T20:52:38.719406+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T20:52:38.719406+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-all.txt": {
@@ -7154,16 +7291,11 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/sinavm-SVM-vless.txt": {
-    "checked": 32,
-    "alive": 31,
+    "checked": 35,
+    "alive": 34,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 2,
-        "date": "2026-11-25T08:58:42.310549+00:00"
-      },
       {
         "checked": 4,
         "alive": 4,
@@ -7208,14 +7340,19 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 3,
+        "alive": 3,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Freedom-Guard-Builder/Freedom-Finder/main/out/configs/mixed.txt": {
-    "checked": 3,
-    "alive": 3,
+    "checked": 4,
+    "alive": 4,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -7233,9 +7370,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-29T07:47:59.401814+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T07:47:59.401814+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt": {
@@ -7269,16 +7411,11 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/vless.txt": {
-    "checked": 39,
-    "alive": 33,
+    "checked": 42,
+    "alive": 36,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 4,
-        "alive": 4,
-        "date": "2026-11-26T08:47:23.498093+00:00"
-      },
       {
         "checked": 4,
         "alive": 4,
@@ -7323,22 +7460,22 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 3,
+        "alive": 3,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/luxxuria/harvester/main/ping_tested.txt": {
-    "checked": 28,
-    "alive": 27,
+    "checked": 30,
+    "alive": 29,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 2,
-        "alive": 2,
-        "date": "2026-11-24T22:48:09.292207+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -7383,9 +7520,14 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-2.txt": {
@@ -7439,16 +7581,11 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/site_access/aistudio.txt": {
-    "checked": 14,
-    "alive": 14,
+    "checked": 16,
+    "alive": 16,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-24T00:17:49.489081+00:00"
-      },
       {
         "checked": 1,
         "alive": 1,
@@ -7493,9 +7630,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10ium/base64-encoder/main/encoded/10ium_mixed_iran.txt": {
@@ -7674,8 +7816,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/FLAT447/v2ray-lists/main/BASE64/BLACK_FULL.txt": {
-    "checked": 14,
-    "alive": 14,
+    "checked": 15,
+    "alive": 15,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -7723,14 +7865,19 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/Z.txt": {
-    "checked": 13,
-    "alive": 13,
+    "checked": 16,
+    "alive": 16,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -7773,14 +7920,19 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 3,
+        "alive": 3,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/port_2053.txt": {
-    "checked": 3,
-    "alive": 2,
+    "checked": 4,
+    "alive": 3,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -7798,9 +7950,14 @@
         "checked": 1,
         "alive": 0,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/port_2087.txt": {
@@ -7974,8 +8131,8 @@
     "parser_gap": false
   },
   "https://shadowmere.xyz/api/b64sub": {
-    "checked": 14,
-    "alive": 14,
+    "checked": 15,
+    "alive": 15,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -8018,9 +8175,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-28T20:26:40.289508+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-28T20:26:40.289508+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_jo.txt": {
@@ -8064,16 +8226,11 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/port_443.txt": {
-    "checked": 17,
-    "alive": 16,
+    "checked": 19,
+    "alive": 18,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
-      {
-        "checked": 1,
-        "alive": 1,
-        "date": "2026-11-23T13:34:24.094317+00:00"
-      },
       {
         "checked": 2,
         "alive": 2,
@@ -8118,9 +8275,14 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-21.txt": {
@@ -8244,8 +8406,8 @@
     "parser_gap": false
   },
   "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/BLACK_SS%2BAll_RUS.txt": {
-    "checked": 4,
-    "alive": 4,
+    "checked": 5,
+    "alive": 5,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -8258,9 +8420,14 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-11-24T10:15:56.845631+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-24T10:15:56.845631+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/FLAT447/v2ray-lists/main/BLACK_FULL.txt": {
@@ -8574,8 +8741,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/robin.nscl.ir.txt": {
-    "checked": 9,
-    "alive": 8,
+    "checked": 10,
+    "alive": 9,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -8603,9 +8770,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/zieng2-wl-vless_lite.txt": {
@@ -8699,8 +8871,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/split/tcp.txt": {
-    "checked": 4,
-    "alive": 4,
+    "checked": 5,
+    "alive": 5,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -8718,9 +8890,14 @@
         "checked": 2,
         "alive": 2,
         "date": "2026-11-28T08:08:48.837713+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-28T08:08:48.837713+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Leon406/SubCrawler/master/sub/share/vless": {
@@ -8964,8 +9141,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/F0rc3Run_vless": {
-    "checked": 6,
-    "alive": 6,
+    "checked": 7,
+    "alive": 7,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -8998,9 +9175,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_full.txt": {
@@ -9174,8 +9356,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/port_80.txt": {
-    "checked": 11,
-    "alive": 11,
+    "checked": 12,
+    "alive": 12,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -9208,9 +9390,14 @@
         "checked": 3,
         "alive": 3,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/26.txt": {
@@ -9264,8 +9451,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/split/xhttp.txt": {
-    "checked": 2,
-    "alive": 1,
+    "checked": 3,
+    "alive": 2,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -9278,9 +9465,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/rtwo2/FastNodes/main/sub/countries/DE.txt": {
@@ -9534,8 +9726,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/HEAD/all/configs.txt": {
-    "checked": 4,
-    "alive": 3,
+    "checked": 5,
+    "alive": 4,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -9553,9 +9745,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Freedom-Guard-Builder/Freedom-Finder/main/out/reports/categories.json": {
@@ -9839,8 +10036,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/split/ipv4.txt": {
-    "checked": 2,
-    "alive": 2,
+    "checked": 4,
+    "alive": 4,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -9853,9 +10050,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/split/reality.txt": {
@@ -9919,8 +10121,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-2.txt": {
-    "checked": 7,
-    "alive": 7,
+    "checked": 9,
+    "alive": 9,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -9948,9 +10150,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-29T20:52:38.719406+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T20:52:38.719406+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/vless.txt": {
@@ -10089,8 +10296,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Freedom-Guard-Builder/Freedom-Finder/main/out/configs/all.txt": {
-    "checked": 3,
-    "alive": 3,
+    "checked": 4,
+    "alive": 4,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -10108,9 +10315,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-29T07:47:59.401814+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T07:47:59.401814+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-14.txt": {
@@ -10194,8 +10406,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/conf-week-history.json": {
-    "checked": 3,
-    "alive": 3,
+    "checked": 4,
+    "alive": 4,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -10213,9 +10425,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-29T20:52:38.719406+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-29T20:52:38.719406+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-27.txt": {
@@ -10234,8 +10451,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/F0rc3Run_shadowsocks": {
-    "checked": 2,
-    "alive": 2,
+    "checked": 3,
+    "alive": 3,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -10248,9 +10465,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/HEAD/main/vless.txt": {
@@ -10349,8 +10571,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/kort0881/vpn-checker-backend/main/checked/RU_Best/ru_white_part3.txt": {
-    "checked": 2,
-    "alive": 2,
+    "checked": 4,
+    "alive": 4,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -10363,9 +10585,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-11-30T08:47:38.322772+00:00"
+      },
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-11-30T08:47:38.322772+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_sub.txt": {
@@ -10429,8 +10656,8 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-19.txt": {
-    "checked": 1,
-    "alive": 1,
+    "checked": 2,
+    "alive": 2,
     "parse_errors": 0,
     "fail_runs": 0,
     "history": [
@@ -10438,9 +10665,14 @@
         "checked": 1,
         "alive": 1,
         "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/10ium/V2ray-Config/main/Splitted-By-Protocol/hysteria2.txt": {
@@ -10459,6 +10691,86 @@
     "parser_gap": false
   },
   "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_no_cf.txt": {
+    "checked": 2,
+    "alive": 1,
+    "parse_errors": 0,
+    "fail_runs": 0,
+    "history": [
+      {
+        "checked": 1,
+        "alive": 0,
+        "date": "2026-12-01T02:31:35.028735+00:00"
+      },
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
+      }
+    ],
+    "updated": "2026-12-01T16:11:59.432652+00:00",
+    "parser_gap": false
+  },
+  "https://bitbucket.org/igareck/vpn-configs-for-russia/raw/main/Export/v2rayN_PC/BLACK_VLESS_RUS_mobile_v2rayN.txt": {
+    "checked": 1,
+    "alive": 1,
+    "parse_errors": 0,
+    "fail_runs": 0,
+    "history": [
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
+      }
+    ],
+    "updated": "2026-12-01T16:11:59.432652+00:00",
+    "parser_gap": false
+  },
+  "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/archives/latest_backup/mixed": {
+    "checked": 2,
+    "alive": 2,
+    "parse_errors": 0,
+    "fail_runs": 0,
+    "history": [
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
+      }
+    ],
+    "updated": "2026-12-01T16:11:59.432652+00:00",
+    "parser_gap": false
+  },
+  "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/port_2096.txt": {
+    "checked": 1,
+    "alive": 1,
+    "parse_errors": 0,
+    "fail_runs": 0,
+    "history": [
+      {
+        "checked": 1,
+        "alive": 1,
+        "date": "2026-12-01T16:11:59.432652+00:00"
+      }
+    ],
+    "updated": "2026-12-01T16:11:59.432652+00:00",
+    "parser_gap": false
+  },
+  "https://raw.githack.com/igareck/vpn-configs-for-russia/main/Export/Base64/PROXIES_ONLY/BLACK_SS%2BAll_RUS_base64.txt": {
+    "checked": 2,
+    "alive": 2,
+    "parse_errors": 0,
+    "fail_runs": 0,
+    "history": [
+      {
+        "checked": 2,
+        "alive": 2,
+        "date": "2026-12-01T16:11:59.432652+00:00"
+      }
+    ],
+    "updated": "2026-12-01T16:11:59.432652+00:00",
+    "parser_gap": false
+  },
+  "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-22.txt": {
     "checked": 1,
     "alive": 0,
     "parse_errors": 0,
@@ -10467,10 +10779,10 @@
       {
         "checked": 1,
         "alive": 0,
-        "date": "2026-12-01T02:31:35.028735+00:00"
+        "date": "2026-12-01T16:11:59.432652+00:00"
       }
     ],
-    "updated": "2026-12-01T02:31:35.028735+00:00",
+    "updated": "2026-12-01T16:11:59.432652+00:00",
     "parser_gap": false
   }
 }
