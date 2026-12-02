@@ -1,6 +1,9 @@
 # proxy-preflight sources
 # Non-MTProto sources for xray E2E check
 
+# === Haven (s0ulcoil/HavenVPN) ===
+https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven
+
 # === FSOCIETY ===
 https://gist.githubusercontent.com/Darlene-Alderson-FSOCIETY/86fa5f2ad8ff17c182f4009c87c0911b/raw/70d240883a803a4088a359b8e988d30587383e1b/CapVPN_Telegram_RE_s_B.txt
 https://gist.githubusercontent.com/Darlene-Alderson-FSOCIETY/86fa5f2ad8ff17c182f4009c87c0911b/raw/70d240883a803a4088a359b8e988d30587383e1b/HiroVPN_Telegram_RE_s_B.txt
