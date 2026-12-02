@@ -12,7 +12,7 @@ import json
 import re
 from dataclasses import dataclass, field
 from typing import Any
-from urllib.parse import parse_qsl, unquote, urlsplit
+from urllib.parse import parse_qsl, quote, unquote, urlencode, urlsplit
 
 SCHEMES = ("vless://", "vmess://", "trojan://", "ss://", "ssr://", "hysteria2://", "hy2://")
 URI_RE = re.compile(r"(?:vless|vmess|trojan|ss|ssr|hysteria2|hy2)://[^\s\"'<>\[\]()]+", re.I)
@@ -32,6 +32,290 @@ class ParsedNode:
 def find_uris(text: str) -> list[str]:
     """Достаёт все URI прокси из произвольного текста (список/подписка)."""
     return [m.group(0).rstrip(".,;|)") for m in URI_RE.finditer(text)]
+
+
+# --- Xray/v2rayN JSON-подписки (мультиконфиг Happ, Remnawave) ---------------
+# Часть панелей отдаёт не список URI, а массив Xray-конфигов: в каждом
+# "remarks" = название группы и "outbounds" = узлы. Без этого разбора такие
+# подписки выглядят пустыми (find_uris не находит ни одной ссылки).
+
+_DEAD_PROTOCOLS = ("freedom", "blackhole", "direct", "block", "dns",
+                   "selector", "urltest", "loadbalance")
+
+
+def _xray_stream(ss: dict[str, Any]) -> dict[str, str]:
+    """streamSettings Xray -> параметры URI (те же имена, что в ссылках)."""
+    net = (ss.get("network") or "tcp").lower()
+    q: dict[str, str] = {}
+    if net in ("raw", "tcp"):
+        q["type"] = "tcp"
+        header = (ss.get("tcpSettings") or {}).get("header") or {}
+        if (header.get("type") or "").lower() == "http":
+            q["type"] = "http"
+            req = header.get("request") or {}
+            path = req.get("path")
+            if path:
+                q["path"] = ",".join(path) if isinstance(path, list) else str(path)
+            host = (req.get("headers") or {}).get("Host")
+            if host:
+                q["host"] = ",".join(host) if isinstance(host, list) else str(host)
+    elif net == "ws":
+        ws = ss.get("wsSettings") or {}
+        q["type"] = "ws"
+        q["path"] = ws.get("path") or "/"
+        host = (ws.get("headers") or {}).get("Host")
+        if host:
+            q["host"] = str(host)
+    elif net in ("grpc", "gun"):
+        g = ss.get("grpcSettings") or {}
+        q["type"] = "grpc"
+        q["serviceName"] = str(g.get("serviceName") or "")
+        if g.get("multiMode"):
+            q["mode"] = "multi"
+    elif net == "xhttp":
+        x = ss.get("xhttpSettings") or {}
+        q["type"] = "xhttp"
+        q["path"] = str(x.get("path") or "/")
+        if x.get("host"):
+            q["host"] = str(x["host"])
+        if x.get("mode"):
+            q["mode"] = str(x["mode"])
+    elif net == "httpupgrade":
+        h = ss.get("httpupgradeSettings") or {}
+        q["type"] = "httpupgrade"
+        q["path"] = str(h.get("path") or "/")
+        if h.get("host"):
+            q["host"] = str(h["host"])
+    else:
+        q["type"] = net
+    security = (ss.get("security") or "none").lower()
+    if security == "reality":
+        rs = ss.get("realitySettings") or {}
+        q["security"] = "reality"
+        for src, dst in (("serverName", "sni"), ("fingerprint", "fp"),
+                         ("publicKey", "pbk"), ("shortId", "sid"), ("spiderX", "spx")):
+            if rs.get(src):
+                q[dst] = str(rs[src])
+    elif security == "tls":
+        ts = ss.get("tlsSettings") or {}
+        q["security"] = "tls"
+        if ts.get("serverName"):
+            q["sni"] = str(ts["serverName"])
+        if ts.get("fingerprint"):
+            q["fp"] = str(ts["fingerprint"])
+        if ts.get("alpn"):
+            q["alpn"] = ",".join(str(a) for a in ts["alpn"])
+    else:
+        q["security"] = "none"
+    return q
+
+
+def xray_outbound_uri(ob: dict[str, Any]) -> str | None:
+    """Один outbound Xray -> URI прокси (None, если узел не поддержан)."""
+    proto = str(ob.get("protocol") or ob.get("type") or "").lower()
+    if not proto or proto in _DEAD_PROTOCOLS:
+        return None
+    st = ob.get("settings") or {}
+    ss = ob.get("streamSettings") or {}
+    tag = str(ob.get("tag") or "")
+    frag = "#" + quote(tag, safe="") if tag else ""
+    if proto == "vless":
+        v = (st.get("vnext") or [{}])[0] or {}
+        u = (v.get("users") or [{}])[0] or {}
+        uid = str(u.get("id") or "")
+        addr = v.get("address")
+        if not (addr and UUID_RE.match(uid)):
+            return None
+        q = {"encryption": str(u.get("encryption") or "none")}
+        if u.get("flow"):
+            q["flow"] = str(u["flow"])
+        q.update(_xray_stream(ss))
+        return f"vless://{uid}@{addr}:{v.get('port') or 443}?{urlencode(q)}{frag}"
+    if proto == "trojan":
+        s = (st.get("servers") or [{}])[0] or {}
+        addr, pw = s.get("address"), s.get("password")
+        if not (addr and pw):
+            return None
+        q = _xray_stream(ss)
+        if q.get("security") == "none":
+            q["security"] = "tls"  # trojan без TLS нерабочий
+        return f"trojan://{quote(str(pw), safe='')}@{addr}:{s.get('port') or 443}?{urlencode(q)}{frag}"
+    if proto in ("hysteria", "hysteria2"):
+        hs = ss.get("hysteriaSettings") or {}
+        addr = st.get("address")
+        auth = hs.get("auth") or st.get("auth") or ""
+        if not (addr and auth):
+            return None
+        ts = ss.get("tlsSettings") or {}
+        q = {"sni": str(ts.get("serverName") or addr), "insecure": "1"}
+        alpn = ts.get("alpn") or ["h3"]
+        q["alpn"] = ",".join(str(a) for a in alpn)
+        return f"hysteria2://{quote(str(auth), safe='')}@{addr}:{st.get('port') or 443}/?{urlencode(q)}{frag}"
+    if proto == "shadowsocks":
+        s = (st.get("servers") or [{}])[0] or {}
+        addr, method, pw = s.get("address"), s.get("method"), s.get("password")
+        if not (addr and method and pw):
+            return None
+        userinfo = base64.urlsafe_b64encode(f"{method}:{pw}".encode()).decode().rstrip("=")
+        return f"ss://{userinfo}@{addr}:{s.get('port') or 443}{frag}"
+    return None
+
+
+def xray_json_uris(text: str) -> list[str]:
+    """Xray-JSON (один конфиг или массив конфигов) -> список URI узлов."""
+    stripped = text.strip()
+    if not stripped or stripped[0] not in "[{":
+        return []
+    try:
+        data = json.loads(stripped)
+    except json.JSONDecodeError:
+        return []
+    configs = data if isinstance(data, list) else [data]
+    uris: list[str] = []
+    for cfg in configs:
+        if not isinstance(cfg, dict):
+            continue
+        for ob in cfg.get("outbounds") or []:
+            if isinstance(ob, dict):
+                uri = xray_outbound_uri(ob)
+                if uri:
+                    uris.append(uri)
+    return uris
+
+
+# --- sing-box JSON (те же панели, другой шаблон подписки) --------------------
+# Marzban/Remnawave отдают sing-box-конфиг, если клиент не опознан как Xray:
+# outbounds[].type вместо .protocol, tls/transport отдельными объектами.
+# Без этого разбора такая подписка выглядит пустой.
+
+_SB_DEAD = ("direct", "block", "dns", "selector", "urltest", "loadbalance",
+            "wireguard", "tor", "ssh", "socks", "http")
+
+
+def _sb_transport(tr: dict[str, Any]) -> dict[str, str]:
+    t = str(tr.get("type") or "").lower()
+    q: dict[str, str] = {}
+    if t == "ws":
+        q.update(type="ws", path=str(tr.get("path") or "/"))
+        host = (tr.get("headers") or {}).get("Host")
+        if host:
+            q["host"] = str(host)
+    elif t == "grpc":
+        q.update(type="grpc", serviceName=str(tr.get("service_name") or ""))
+    elif t == "httpupgrade":
+        q.update(type="httpupgrade", path=str(tr.get("path") or "/"))
+        if tr.get("host"):
+            q["host"] = str(tr["host"])
+    elif t in ("http", "h2"):
+        q.update(type="http", path=str(tr.get("path") or "/"))
+        host = (tr.get("headers") or {}).get("Host") or tr.get("host")
+        if host:
+            q["host"] = str(host)
+    elif t == "xhttp":
+        q.update(type="xhttp", path=str(tr.get("path") or "/"))
+        if tr.get("host"):
+            q["host"] = str(tr["host"])
+        if tr.get("mode"):
+            q["mode"] = str(tr["mode"])
+    elif t:
+        q["type"] = t
+    return q
+
+
+def _sb_tls(tls: dict[str, Any]) -> dict[str, str]:
+    if not tls or not tls.get("enabled"):
+        return {"security": "none"}
+    q: dict[str, str] = {"security": "tls"}
+    if tls.get("server_name"):
+        q["sni"] = str(tls["server_name"])
+    fp = (tls.get("utls") or {}).get("fingerprint")
+    if fp:
+        q["fp"] = str(fp)
+    if tls.get("alpn"):
+        q["alpn"] = ",".join(str(a) for a in tls["alpn"])
+    reality = tls.get("reality") or {}
+    if reality.get("enabled"):
+        q["security"] = "reality"
+        if reality.get("public_key"):
+            q["pbk"] = str(reality["public_key"])
+        if reality.get("short_id"):
+            q["sid"] = str(reality["short_id"])
+    return q
+
+
+def singbox_outbound_uri(ob: dict[str, Any]) -> str | None:
+    """Один outbound sing-box -> URI прокси."""
+    typ = str(ob.get("type") or "").lower()
+    if not typ or typ in _SB_DEAD:
+        return None
+    server, port = ob.get("server"), ob.get("server_port") or ob.get("port")
+    if not server or not port:
+        return None
+    tag = str(ob.get("tag") or "")
+    frag = "#" + quote(tag, safe="") if tag else ""
+    tls = _sb_tls(ob.get("tls") or {})
+    base = _sb_transport(ob.get("transport") or {})
+    if typ == "vless":
+        uuid = str(ob.get("uuid") or "")
+        if not UUID_RE.match(uuid):
+            return None
+        q = {"encryption": "none"}
+        if ob.get("flow"):
+            q["flow"] = str(ob["flow"])
+        q.update(base)
+        q.update(tls)
+        return f"vless://{uuid}@{server}:{port}?{urlencode(q)}{frag}"
+    if typ == "trojan":
+        pw = ob.get("password")
+        if not pw:
+            return None
+        q = dict(base)
+        q.update(tls if tls["security"] != "none" else {"security": "tls"})
+        return f"trojan://{quote(str(pw), safe='')}@{server}:{port}?{urlencode(q)}{frag}"
+    if typ in ("hysteria2", "hy2"):
+        pw = ob.get("password") or ob.get("auth")
+        if not pw:
+            return None
+        q = {"sni": str((ob.get("tls") or {}).get("server_name") or server), "insecure": "1"}
+        return f"hysteria2://{quote(str(pw), safe='')}@{server}:{port}/?{urlencode(q)}{frag}"
+    if typ == "shadowsocks":
+        method, pw = ob.get("method"), ob.get("password")
+        if not (method and pw):
+            return None
+        userinfo = base64.urlsafe_b64encode(f"{method}:{pw}".encode()).decode().rstrip("=")
+        return f"ss://{userinfo}@{server}:{port}{frag}"
+    return None
+
+
+def singbox_json_uris(text: str) -> list[str]:
+    """sing-box JSON (один конфиг или массив) -> список URI узлов."""
+    stripped = text.strip()
+    if not stripped or stripped[0] not in "[{":
+        return []
+    try:
+        data = json.loads(stripped)
+    except json.JSONDecodeError:
+        return []
+    configs = data if isinstance(data, list) else [data]
+    uris: list[str] = []
+    for cfg in configs:
+        if not isinstance(cfg, dict):
+            continue
+        for ob in cfg.get("outbounds") or []:
+            if isinstance(ob, dict) and "type" in ob:
+                uri = singbox_outbound_uri(ob)
+                if uri:
+                    uris.append(uri)
+    return uris
+
+
+def extract_uris(content: bytes) -> list[str]:
+    """Универсальный разбор подписки: URI-список, base64, Xray-JSON или sing-box JSON."""
+    text = decode_subscription(content)
+    uris = find_uris(text)
+    if uris:
+        return uris
+    return xray_json_uris(text) or singbox_json_uris(text)
 
 
 def decode_subscription(content: bytes) -> str:
@@ -187,8 +471,10 @@ def parse_uri(uri: str, category: str = "other", source: str = "") -> ParsedNode
         if tls:
             out["tls"] = tls
         flow = (q.get("flow") or "").lower()
-        if flow == "xtls-rprx-vision" and tls and "reality" not in tls:
-            # VISION требует TCP transport; с ws/grpc несовместим.
+        if flow == "xtls-rprx-vision" and tls:
+            # VISION живёт только на TCP-транспорте, но с Reality он работает
+            # штатно (самая частая современная связка) — flow сохраняем и там,
+            # иначе сервер с flow=xtls-rprx-vision не пустит клиента.
             if (q.get("type") or "tcp").lower() in ("tcp", "raw", ""):
                 out["flow"] = flow
         out = _finalize(out, q, name)
