@@ -1,5 +1,6 @@
 # Working proxies - VERIFIED FROM A WINDOWS LAPTOP, 2026-10-09 09:59 UTC
-# 34 configs. Each one passed 3 of 3 independent test rounds.
+# 43 entries: 34 ss/vless nodes (each 3 of 3 rounds, below) + 9 HTTP forward
+# proxies verified separately 2026-12-05 (block at the end).
 # Test = real HTTPS request through the node (api.ipify.org + gstatic generate_204).
 # exit-IP and latency below are what the laptop measured, not what the gateway claims.
 # All nodes come from public free subscription lists (22 public sources).
@@ -41,3 +42,17 @@ vless://3c48b5f5-7766-4896-874e-b3ba1860e83a@195.154.118.134:443?type=tcp&securi
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080?#lane12-ss-exit193.29.139.164-353ms-laptop
 vless://501a2da5-cb22-4a3f-915e-e3b821d1d62d@87.199.205.28:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw&sid=ef1d3554c652a436&sni=vkvd754.okcdn.ru#lane12-vless-exit87.199.205.28-496ms-laptop
 
+# --- HTTP forward proxies, verified 2026-12-05 15:52 UTC (this session) ---
+# 9 entries. Test: plain HTTP GET http://api.ipify.org through the proxy -
+# 200 + exit IP, 2 consecutive rounds. All 9 exit via 41.220.17.62, and
+# HTTPS/CONNECT through them fails, so these are HTTP-only forward proxies,
+# not ss/vless nodes. Keep them out of the node configs above when importing.
+http://41.220.16.211:80
+http://41.220.16.213:80
+http://41.220.16.218:80
+http://41.220.16.219:80
+http://197.221.234.149:80
+http://197.221.240.176:80
+http://197.221.240.240:80
+http://197.221.240.247:80
+http://197.221.249.196:80
