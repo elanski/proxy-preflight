@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "project": "elanski/proxy-preflight",
+  "project_commit": "d6d63ca74fb540c485046697f41a708bf35c7a73",
+  "run_id": "run800",
+  "generated_utc": "2026-12-05T13:45:39Z",
+  "host": "nl1.nodaroo.fun",
+  "public_ip": "164.152.123.70",
+  "location": "Amsterdam, NL — Host Havoc / nl1.nodaroo.fun",
+  "backend": "xray-knife",
+  "counts": {
+    "tested": 800,
+    "live": 141,
+    "ru": 9,
+    "other": 132,
+    "dead": 574,
+    "duplicate_exit": 85,
+    "speed_measured": 123,
+    "speed_status_counts": {
+      "measured": 123,
+      "partial": 7,
+      "failed": 11
+    },
+    "download_median_mbps": 28.993,
+    "download_max_mbps": 1259.589,
+    "upload_median_mbps": 25.214,
+    "duration_sec": 410.1
+  },
+  "files": [
+    "subscriptions_live.txt",
+    "subscriptions_ru.txt",
+    "subscriptions_other.txt",
+    "subscriptions_top.txt",
+    "subscriptions_fastest.txt",
+    "live_speed.csv",
+    "dead.csv",
+    "report.json",
+    "summary.json",
+    "run_meta.json"
+  ]
+}

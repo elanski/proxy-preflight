@@ -1,0 +1,36 @@
+{
+  "generated_utc": "2026-12-05T13:45:39Z",
+  "stage": "/home/container/pp/run800",
+  "hostname": "nl1.nodaroo.fun",
+  "public_ip": "164.152.123.70",
+  "backend": "xray-knife",
+  "sources_count": 629,
+  "tested": 800,
+  "live": 141,
+  "ru": 9,
+  "other": 132,
+  "dead": 574,
+  "duplicate_exit": 85,
+  "speed_measured": 123,
+  "speed_status_counts": {
+    "measured": 123,
+    "partial": 7,
+    "failed": 11
+  },
+  "download_median_mbps": 28.993,
+  "download_max_mbps": 1259.589,
+  "upload_median_mbps": 25.214,
+  "duration_sec": 410.1,
+  "files": [
+    "subscriptions_live.txt",
+    "subscriptions_ru.txt",
+    "subscriptions_other.txt",
+    "subscriptions_top.txt",
+    "subscriptions_fastest.txt",
+    "live_speed.csv",
+    "dead.csv",
+    "report.json",
+    "summary.json",
+    "run_meta.json"
+  ]
+}
