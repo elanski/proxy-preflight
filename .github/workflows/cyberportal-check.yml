@@ -146,11 +146,62 @@ jobs:
           print('Stats headers written')
           PY
 
+      - name: Merge CP + main lists
+        run: |
+          python3 - <<'PY'
+          import datetime, os
+
+          def read(path):
+              if not os.path.isfile(path):
+                  return []
+              with open(path, encoding='utf-8') as f:
+                  return [l.strip() for l in f if l.strip() and not l.startswith('#')]
+
+          def merge(primary, secondary):
+              out, seen = [], set()
+              for line in primary + secondary:
+                  key = line.split('#', 1)[0].strip()
+                  if key and key not in seen:
+                      seen.add(key)
+                      out.append(line)
+              return out
+
+          now = datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC')
+          cp = read('configs/available_cp')
+          main = read('configs/available')
+          merged = merge(cp, main)          # CP first, main fills the rest
+          cp_ru = read('configs/available_cp_ru')
+          main_ru = read('configs/available_ru')
+          merged_ru = merge(cp_ru, main_ru)
+
+          def write(path, lines, label):
+              with open(path, 'w', encoding='utf-8') as f:
+                  f.write('# Proxy preflight — ' + label + ' — ' + str(len(lines)) +
+                          ' live (CP priority, dedup by endpoint)\n')
+                  f.write('# Updated: ' + now + '\n')
+                  for line in lines:
+                      f.write(line + '\n')
+
+          write('configs/available_all', merged, 'CP + main')
+          write('configs/available_all_ru', merged_ru, 'CP RU + main RU')
+          for src, dst in (('configs/available_cp', 'configs/available_cp(top100)'),
+                           ('configs/available_cp_ru', 'configs/available_cp_ru(top100)'),
+                           ('configs/available_all', 'configs/available_all(top100)')):
+              lines = read(src)
+              with open(dst, 'w', encoding='utf-8') as f:
+                  for line in lines[:100]:
+                      f.write(line + '\n')
+          print('CP:', len(cp), 'main:', len(main), 'merged:', len(merged),
+                '| RU merged:', len(merged_ru))
+          PY
+
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add configs/available_cp "configs/available_cp(top100)" configs/available_cp_ru configs/tcp_cp \
+          git add configs/available_cp "configs/available_cp(top100)" configs/available_cp_ru \
+                  "configs/available_cp_ru(top100)" configs/tcp_cp \
+                  configs/available_all configs/available_all_ru "configs/available_all(top100)" \
                   scripts/fetch_cyberportal.py scripts/tcp_prefilter.py sources_cp.json || true
           git diff --staged --quiet && echo "No changes" && exit 0
           LIVE=$(wc -l < configs/available_cp 2>/dev/null || echo 0)
