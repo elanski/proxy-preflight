@@ -1,0 +1,16 @@
+{
+  "collected": 226787,
+  "mk_candidates": 226787,
+  "mk_live": 480,
+  "quality_checked": 480,
+  "quality_live": 114,
+  "quality_dead": 49,
+  "duplicate_exit": 317,
+  "speed_measured": 101,
+  "timings": {
+    "collect_sec": 41,
+    "mk_sec": 2035,
+    "quality_sec": 90,
+    "speed_sec": 115
+  }
+}
