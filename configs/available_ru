@@ -1,17 +1,31 @@
-# Proxy preflight — 15 live / 8000 total (xray E2E)
-# Updated: 2026-12-05 18:20 UTC
-hysteria2://https%3A%2F%2Fxship.best@starlink-ft.251313.xyz:443?insecure=1&sni=xship.top#%5BOpenRay%5D%20%F0%9F%8C%90XX-1689
-hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?insecure=1&sni=cn2.jp.fastline0927.com#%E6%97%A5%E6%9C%AC1%7C%40ripaojiedian
-hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?insecure=1&sni=sky1.tw.fastline0927.com#%E5%8F%B0%E6%B9%BE4%7C%40ripaojiedian
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?sni=se-reserv.alderfield.apruxdomain.xyz#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20HYSTERIA2%20%7C%20718
-hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?sni=hysteria.udpgw.com&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#%5BOpenRay%5D%20%F0%9F%8C%90XX-1246
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ex.physics.rest:443?sni=ex.physics.rest#Rose%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20HYSTERIA2%20%7C%20734
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#V2ray_official-253
-vless://239e4bba-b0b9-4e50-a3a5-175c2b9bbeef@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#REALITY|US🇺🇸
+# Proxy preflight — 29 live / 8000 total (xray E2E)
+# Updated: 2026-12-06 00:25 UTC
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@nl.alderfield.apruxdomain.xyz:443?sni=nl.alderfield.apruxdomain.xyz&security=tls#%5BOpenRay%5D%20%F0%9F%8C%90XX-1405
+hysteria2://307ee0e53ea04dfd86a7f2f9fcd53844@s5.libertyrunet.store:443?sni=s5.libertyrunet.store&security=tls#@V2ray_Collector
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#@VPsave
+hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@pixelcast.wwwinternetvideo.click:443?insecure=1&sni=pixelcast.wwwinternetvideo.click#🇩🇪 6 - DE - Hysteria2/QUIC - 443
+hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443?insecure=1&sni=fin14qr.wwwinternetvideo.click#🇩🇪 14 - DE - Hysteria2/QUIC - 443
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz#Rose%20%7C%20%F0%9F%87%A8%F0%9F%87%AD%20CH%20%7C%20HYSTERIA2%20%7C%20680
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi-reserv.alderfield.apruxdomain.xyz:443?sni=fi-reserv.alderfield.apruxdomain.xyz&security=tls#%5BOpenRay%5D%20%F0%9F%8C%90XX-33
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector
+hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443?insecure=1&sni=kd1.kr.fastline0927.com#%E9%9F%A9%E5%9B%BD2%7C%40ripaojiedian
+vless://6eab6fd2-00ec-48a6-8628-daece1a012e9@xray1-direct-mci1-fs-ce.freesocks.work:443?flow=xtls-rprx-vision&fp=chrome&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&security=reality&sni=dl.google.com&type=tcp#%5BOpenRay%5D%20%F0%9F%8C%90XX-736
+hy2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443/?sni=kd1.kr.fastline0927.com#%E9%9F%A9%E5%9B%BD2%7C%40ripaojiedian
 vless://9b0740d9-020b-487d-85c8-9b5a5d312e2c@xray1-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#REALITY|US🇺🇸
-vless://258cf74a-d555-4459-8109-81e7953c8cc2@xray2-direct-mci1-fs-ce.freesocks.work:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dl.google.com&fp=chrome&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI#REALITY|US🇺🇸
+vless://225c5e9d-32ce-4ff6-bbd9-312b1a0be5dc@xray1-direct-mci1-fs-ce.freesocks.work:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dl.google.com&fp=chrome&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI#REALITY|US🇺🇸
+hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?insecure=1&sni=cn2.jp.fastline0927.com#%E6%97%A5%E6%9C%AC1%7C%40ripaojiedian
+hysteria2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?insecure=1&sni=www.cloudflare.com#%5BOpenRay%5D%20%F0%9F%8C%90XX-552
+hysteria2://https%3A%2F%2Fxship.best@starlink-ft.251313.xyz:443?insecure=1&sni=xship.top#%5BOpenRay%5D%20%F0%9F%8C%90XX-1767
 hysteria2://e1f70bc4-0af5-44e8-ab5f-df8f4c408821@nd.stopurban.ru:443?alpn=h3&sni=nd.stopurban.ru#Rose%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20HYSTERIA2%20%7C%20661
-vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&security=reality&sid=c1064ddb&sni=user.betust.net&spx=/&type=tcp#4Nika-cb6a979f8f
-vless://711c018e-2692-4aa8-93f3-544d83fcd16c@jdwacdi.cvewfjg.shop:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=7a76f3c4b9dd&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs#4Kian-e27354447e
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@uejc41hge.it-node.552213.xyz:20000?flow=xtls-rprx-vision&fp=chrome&pbk=ZxiJPtxDoY0HSRIdacb904ZAbNQUyIkEujamOrbE6DU&security=reality&sid=bf978d09&sni=docs.newsbank.com&type=tcp#4FreeIran-aeb932c2ab
-vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?type=tcp&headerType=none&security=reality&encryption=none&sni=lt.glassgrove.cloud&fp=firefox&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&sid=a1ab5a56bcca15&flow=xtls-rprx-vision#4FreeIran-8f9ca95a50
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3Ftelegram---planb_net---planb_net---planb_net---planb_net&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40ConfigV2RayNG
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40ConfigV2RayNG
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#RU%E3%80%90%E9%AB%98%E9%80%9F%E8%8A%82%E7%82%B9%EF%BC%9Ahttps%3A//vip.a3f.xyz%E3%80%9130
+vless://711c018e-2692-4aa8-93f3-544d83fcd16c@jdvymxi.cvewfjg.shop:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=7a76f3c4b9dd&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs#4Kian-2517035ef8
+vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#%40ConfigV2RayNG
+vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#@ConfigV2RayNG
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@nl2.nfnpx.online:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl2.nfnpx.online&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&spx=%2F#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20-%20216.57.105.110%20-%20By%20q31r
+vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?security=reality&encryption=none&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=lt.glassgrove.cloud&sid=a1ab5a56bcca15#@filembad
+vless://554c6aaa-2265-4fe4-be51-f2d3b32b4250@direct.newsportal.click:8443?encryption=none&flow=xtls-rprx-vision&pbk=eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI&security=reality&sid=10e8df4315515493&sni=max.ru&type=tcp#🇩🇪 189 - DE - VLESS/REALITY/PBK/SID/VISION - 8443
+vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=chrome&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&packetEncoding=xudp#%5BOpenRay%5D%20%F0%9F%8C%90XX-1192
+vless://54b7761a-113d-4f4c-8552-95cf3e314f15@vde.b.qaz.it.com:9543?&security=reality&flow=xtls-rprx-vision&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf&fp=firefox&sni=storage.yandexcloud.net&type=tcp&headerType=none&host=storage.yandexcloud.net&path=%2F#%5BOpenRay%5D%20%F0%9F%8C%90XX-1787
+hy2://36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6@jpk.wentibuxiaobuda.xyz:443?#%5BOpenRay%5D%20%F0%9F%8C%90XX-156
