@@ -1,0 +1,158 @@
+name: CYBERPORTAL CP check
+
+on:
+  schedule:
+    - cron: "15 */2 * * *"   # every 2 hours at :15
+  workflow_dispatch:
+
+concurrency:
+  group: cyberportal-check
+  cancel-in-progress: false
+
+env:
+  MODE: single
+  OUTPUT_FILE: available_cp
+  OUTPUT_DIR: configs
+  OUTPUT_ADD_DATE: 'false'
+  MAX_WORKERS: 500
+  EXPORT_FORMAT: txt
+  ENABLE_CACHE: 'false'
+  TEST_URLS: http://www.google.com/generate_204,http://www.cloudflare.com/cdn-cgi/trace
+  TEST_URLS_HTTPS: https://www.gstatic.com/generate_204
+  REQUIRE_HTTPS: 'true'
+  STRONG_STYLE_TEST: 'true'
+  STRONG_STYLE_TIMEOUT: '6'
+  STRONG_MAX_RESPONSE_TIME: '5'
+  STRONG_DOUBLE_CHECK: 'true'
+  STRONG_ATTEMPTS: '3'
+  REQUESTS_PER_URL: '2'
+  MIN_SUCCESSFUL_REQUESTS: '2'
+  MIN_SUCCESSFUL_URLS: '2'
+  REQUEST_DELAY: '0.1'
+  CONNECT_TIMEOUT: '6'
+  CONNECT_TIMEOUT_SLOW: '14'
+  MAX_RESPONSE_TIME: '6'
+  MAX_LATENCY_MS: '2500'
+  VERIFY_HTTPS_SSL: 'false'
+  STABILITY_CHECKS: '1'
+  STABILITY_CHECK_DELAY: '1.5'
+  STRICT_MODE: 'true'
+  STRICT_MODE_REQUIRE_ALL: 'true'
+  XRAY_STARTUP_WAIT: '1.5'
+  XRAY_STARTUP_POLL_INTERVAL: '0.2'
+  XRAY_PORT_WAIT: '8'
+  BASE_PORT: '30000'
+  XRAY_PATH: xray_dist/xray
+  AUTO_COMMENT: ' verified · cyberportal'
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          token: ${{ github.token }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt -q
+
+      - name: Verify xray
+        run: |
+          chmod +x xray_dist/xray
+          xray_dist/xray version
+
+      - name: Harvest CYBERPORTAL CP packs
+        run: python3 scripts/fetch_cyberportal.py
+
+      - name: TCP prefilter (non-E2E protocols)
+        continue-on-error: true
+        run: python3 scripts/tcp_prefilter.py links_tcp_cp.txt configs/tcp_cp
+
+      - name: Merge CP E2E candidates
+        run: |
+          mkdir -p configs
+          python3 - <<'PY'
+          import os
+          urls = [l.strip() for l in open('links_cp.txt') if l.strip() and not l.startswith('#')]
+          out, seen = [], set()
+          for u in urls:
+              path = u[7:] if u.startswith('file://') else u
+              with open(path, encoding='utf-8') as f:
+                  for line in f:
+                      line = line.strip()
+                      if line.startswith(('vless://', 'vmess://', 'trojan://', 'ss://', 'hysteria2://', 'hy2://')):
+                          key = line.split('#', 1)[0].strip()
+                          if key and key not in seen:
+                              seen.add(key)
+                              out.append(key)
+          with open('configs/cp_merged.txt', 'w', encoding='utf-8') as f:
+              f.write('\n'.join(out) + ('\n' if out else ''))
+          print('CP E2E candidates:', len(out))
+          PY
+
+      - name: Xray full check
+        run: |
+          TOTAL=$(wc -l < configs/cp_merged.txt 2>/dev/null || echo 0)
+          echo "CP candidates: $TOTAL"
+          if [ -s configs/cp_merged.txt ]; then
+            python3 -m lib.vless_checker configs/cp_merged.txt
+          else
+            touch configs/available_cp
+          fi
+
+      - name: Filter RU proxies by CIDR
+        run: |
+          if [ -f cidrlist ] && [ -s cidrlist ]; then
+            python3 filter_cidr.py configs/available_cp configs/available_cp_ru --cidrlist cidrlist || \
+              cp configs/available_cp configs/available_cp_ru
+          else
+            echo "::warning::No cidrlist found, skipping RU filter"
+            cp configs/available_cp configs/available_cp_ru 2>/dev/null || true
+          fi
+
+      - name: Prepare header stats
+        run: |
+          python3 - <<'PY'
+          import datetime, os
+          now = datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC')
+          for fname in ['configs/available_cp', 'configs/available_cp_ru', 'configs/available_cp(top100)']:
+              if not os.path.isfile(fname):
+                  continue
+              with open(fname) as f:
+                  lines = [l.strip() for l in f if l.strip() and not l.startswith('#')]
+              total_in = 0
+              if os.path.isfile('configs/cp_merged.txt'):
+                  with open('configs/cp_merged.txt') as f:
+                      total_in = sum(1 for l in f if l.strip())
+              with open(fname, 'w') as f:
+                  f.write('# CYBERPORTAL CP — ' + str(len(lines)) + ' live / ' + str(total_in) + ' total (xray E2E)\n')
+                  f.write('# Updated: ' + now + '\n')
+                  for p in lines:
+                      f.write(p + '\n')
+          print('Stats headers written')
+          PY
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add configs/available_cp "configs/available_cp(top100)" configs/available_cp_ru configs/tcp_cp \
+                  scripts/fetch_cyberportal.py scripts/tcp_prefilter.py sources_cp.json || true
+          git diff --staged --quiet && echo "No changes" && exit 0
+          LIVE=$(wc -l < configs/available_cp 2>/dev/null || echo 0)
+          git commit -m "chore: ${LIVE} live CYBERPORTAL CP proxies [cyberportal-check]"
+          git push || { git pull --rebase --autostash -q origin main && git push; }
