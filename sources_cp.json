@@ -1,7 +1,7 @@
 {
   "index": "https://warp-gen.cyb-portal.org/api/subscriptions",
-  "indexUpdated": "06.12.2026 08:19 MSK",
-  "generated": "2026-12-06T05:23:55Z",
+  "indexUpdated": "06.12.2026 18:33 MSK",
+  "generated": "2026-12-06T15:37:00Z",
   "mode": "all-supported",
   "packs": {
     "CP-001": {
@@ -10,13 +10,13 @@
         "tcp": "sources_cp/tcp/CP-001.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-001.txt",
-      "updated": "06.12.2026 03:04 MSK",
+      "updated": "06.12.2026 15:47 MSK",
       "name": "🌀 CYBERPORTAL WL — Shadowsocks All RU",
-      "raw": 1221,
-      "kept": 1220,
-      "e2e": 133,
-      "tcp": 1087,
-      "sha256": "98fac53b12587ade"
+      "raw": 1158,
+      "kept": 1157,
+      "e2e": 137,
+      "tcp": 1020,
+      "sha256": "9107776e5ace600e"
     },
     "CP-002": {
       "file": {
@@ -24,13 +24,13 @@
         "tcp": "sources_cp/tcp/CP-002.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-002.txt",
-      "updated": "06.12.2026 03:04 MSK",
+      "updated": "06.12.2026 15:47 MSK",
       "name": "🌀 CYBERPORTAL WL — VLESS Black All RU",
-      "raw": 1122,
-      "kept": 1122,
-      "e2e": 1122,
+      "raw": 1608,
+      "kept": 1608,
+      "e2e": 1608,
       "tcp": 0,
-      "sha256": "516f8b8e78bc1edf"
+      "sha256": "038558a293b1d820"
     },
     "CP-003": {
       "file": {
@@ -38,13 +38,13 @@
         "tcp": "sources_cp/tcp/CP-003.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-003.txt",
-      "updated": "06.12.2026 03:04 MSK",
+      "updated": "06.12.2026 15:47 MSK",
       "name": "🌀 CYBERPORTAL WL — VLESS Black Mobile RU",
       "raw": 139,
       "kept": 139,
-      "e2e": 61,
-      "tcp": 78,
-      "sha256": "d82ac0b258224688"
+      "e2e": 68,
+      "tcp": 71,
+      "sha256": "38e6f6631673fb30"
     },
     "CP-005": {
       "file": {
@@ -52,13 +52,13 @@
         "tcp": "sources_cp/tcp/CP-005.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-005.txt",
-      "updated": "06.12.2026 07:19 MSK",
+      "updated": "06.12.2026 17:33 MSK",
       "name": "🌀 CYBERPORTAL WL — VLESS Reality Mobile",
-      "raw": 150,
-      "kept": 150,
-      "e2e": 144,
-      "tcp": 6,
-      "sha256": "1d67058f2b054667"
+      "raw": 147,
+      "kept": 147,
+      "e2e": 139,
+      "tcp": 8,
+      "sha256": "e41d3252916d71be"
     },
     "CP-006": {
       "file": {
@@ -66,13 +66,13 @@
         "tcp": "sources_cp/tcp/CP-006.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-006.txt",
-      "updated": "06.12.2026 07:19 MSK",
+      "updated": "06.12.2026 17:33 MSK",
       "name": "🌀 CYBERPORTAL WL — CIDR White All RU",
-      "raw": 370,
-      "kept": 370,
-      "e2e": 356,
-      "tcp": 14,
-      "sha256": "6690180ac8c3d093"
+      "raw": 205,
+      "kept": 205,
+      "e2e": 193,
+      "tcp": 12,
+      "sha256": "c0c1f9446ebcb25a"
     },
     "CP-007": {
       "file": {
@@ -80,13 +80,13 @@
         "tcp": "sources_cp/tcp/CP-007.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-007.txt",
-      "updated": "06.12.2026 07:19 MSK",
+      "updated": "06.12.2026 17:33 MSK",
       "name": "🌀 CYBERPORTAL WL — CIDR White Checked RU",
-      "raw": 21,
-      "kept": 21,
-      "e2e": 18,
-      "tcp": 3,
-      "sha256": "a5f9e0c972044a53"
+      "raw": 11,
+      "kept": 11,
+      "e2e": 11,
+      "tcp": 0,
+      "sha256": "31b91556f5ddbd6f"
     },
     "CP-008": {
       "file": {
@@ -94,13 +94,13 @@
         "tcp": "sources_cp/tcp/CP-008.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-008.txt",
-      "updated": "06.12.2026 07:19 MSK",
+      "updated": "06.12.2026 17:33 MSK",
       "name": "🌀 CYBERPORTAL WL — SNI White All RU",
-      "raw": 68,
-      "kept": 68,
-      "e2e": 68,
+      "raw": 67,
+      "kept": 67,
+      "e2e": 67,
       "tcp": 0,
-      "sha256": "9cc881ee0c87e9d7"
+      "sha256": "5921216975bfcc33"
     },
     "CP-009": {
       "file": {
@@ -108,13 +108,13 @@
         "tcp": "sources_cp/tcp/CP-009.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-009.txt",
-      "updated": "06.12.2026 08:04 MSK",
+      "updated": "06.12.2026 11:34 MSK",
       "name": "🌀 CYBERPORTAL WL — White List · LTE 3",
-      "raw": 9,
-      "kept": 9,
-      "e2e": 8,
-      "tcp": 1,
-      "sha256": "cf3f214c275226a2"
+      "raw": 10,
+      "kept": 10,
+      "e2e": 10,
+      "tcp": 0,
+      "sha256": "5b384bf60e8615c2"
     },
     "CP-010": {
       "file": {
@@ -150,13 +150,13 @@
         "tcp": "sources_cp/tcp/CP-012.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-012.txt",
-      "updated": "06.12.2026 08:04 MSK",
+      "updated": "06.12.2026 18:03 MSK",
       "name": "🌀 CYBERPORTAL WL — VLESS Universal",
-      "raw": 106,
-      "kept": 106,
-      "e2e": 106,
+      "raw": 108,
+      "kept": 108,
+      "e2e": 108,
       "tcp": 0,
-      "sha256": "0f3daa8b52e69b81"
+      "sha256": "367a71a2b054758d"
     },
     "CP-013": {
       "file": {
@@ -164,13 +164,13 @@
         "tcp": "sources_cp/tcp/CP-013.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-013.txt",
-      "updated": "06.12.2026 06:49 MSK",
+      "updated": "06.12.2026 15:32 MSK",
       "name": "🌀 CYBERPORTAL WL — Mixed Core A",
-      "raw": 3133,
-      "kept": 3132,
-      "e2e": 2545,
-      "tcp": 587,
-      "sha256": "02c3a59cd8b2fb59"
+      "raw": 3122,
+      "kept": 3121,
+      "e2e": 2516,
+      "tcp": 605,
+      "sha256": "bc3df895f809075e"
     },
     "CP-014": {
       "file": {
@@ -178,13 +178,13 @@
         "tcp": "sources_cp/tcp/CP-014.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-014.txt",
-      "updated": "06.12.2026 03:04 MSK",
+      "updated": "06.12.2026 09:04 MSK",
       "name": "🌀 CYBERPORTAL WL — Mixed Core B",
-      "raw": 5034,
-      "kept": 5034,
-      "e2e": 188,
-      "tcp": 4846,
-      "sha256": "562af14fe45f82ae"
+      "raw": 4997,
+      "kept": 4997,
+      "e2e": 219,
+      "tcp": 4778,
+      "sha256": "d0ca97e7afa4e770"
     },
     "CP-015": {
       "file": {
@@ -192,13 +192,13 @@
         "tcp": "sources_cp/tcp/CP-015.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-015.txt",
-      "updated": "06.12.2026 05:04 MSK",
+      "updated": "06.12.2026 12:50 MSK",
       "name": "🌀 CYBERPORTAL WL — Mixed Core C",
-      "raw": 353,
-      "kept": 353,
-      "e2e": 244,
-      "tcp": 109,
-      "sha256": "22733f07d6fc6245"
+      "raw": 345,
+      "kept": 345,
+      "e2e": 230,
+      "tcp": 115,
+      "sha256": "668a4ddc21a301e9"
     },
     "CP-016": {
       "file": {
@@ -206,13 +206,13 @@
         "tcp": "sources_cp/tcp/CP-016.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-016.txt",
-      "updated": "06.12.2026 08:04 MSK",
+      "updated": "06.12.2026 18:18 MSK",
       "name": "🌀 CYBERPORTAL WL — Proxy Mix",
-      "raw": 116,
-      "kept": 116,
-      "e2e": 40,
-      "tcp": 76,
-      "sha256": "3f5437aa6881f7df"
+      "raw": 90,
+      "kept": 90,
+      "e2e": 23,
+      "tcp": 67,
+      "sha256": "7953e031849d026f"
     },
     "CP-017": {
       "file": {
@@ -220,13 +220,13 @@
         "tcp": "sources_cp/tcp/CP-017.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-017.txt",
-      "updated": "06.12.2026 04:19 MSK",
+      "updated": "06.12.2026 11:49 MSK",
       "name": "🌀 CYBERPORTAL WL — Toolkit Mix",
-      "raw": 304,
-      "kept": 304,
-      "e2e": 83,
-      "tcp": 221,
-      "sha256": "f25f261982fc0962"
+      "raw": 288,
+      "kept": 288,
+      "e2e": 74,
+      "tcp": 214,
+      "sha256": "05ab7170c462ab1e"
     },
     "CP-018": {
       "file": {
@@ -234,13 +234,13 @@
         "tcp": "sources_cp/tcp/CP-018.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-018.txt",
-      "updated": "06.12.2026 04:34 MSK",
+      "updated": "06.12.2026 13:05 MSK",
       "name": "🌀 CYBERPORTAL WL — VLESS Pack A",
       "raw": 837,
       "kept": 837,
       "e2e": 837,
       "tcp": 0,
-      "sha256": "b5a1478d839f75c5"
+      "sha256": "4d1b178815d3c47c"
     },
     "CP-019": {
       "file": {
@@ -248,13 +248,13 @@
         "tcp": "sources_cp/tcp/CP-019.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-019.txt",
-      "updated": "06.12.2026 08:04 MSK",
+      "updated": "06.12.2026 18:18 MSK",
       "name": "🌀 CYBERPORTAL WL — White List · LTE",
-      "raw": 88,
-      "kept": 88,
-      "e2e": 73,
-      "tcp": 15,
-      "sha256": "47fc6a7f4b803e75"
+      "raw": 78,
+      "kept": 78,
+      "e2e": 64,
+      "tcp": 14,
+      "sha256": "d9ccb1ac4ad84c41"
     },
     "CP-020": {
       "file": {
@@ -262,13 +262,13 @@
         "tcp": "sources_cp/tcp/CP-020.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-020.txt",
-      "updated": "06.12.2026 02:19 MSK",
+      "updated": "06.12.2026 10:04 MSK",
       "name": "🌀 CYBERPORTAL WL — Auto Pack",
-      "raw": 338,
-      "kept": 338,
-      "e2e": 178,
-      "tcp": 160,
-      "sha256": "0a1b1414f13f0ebc"
+      "raw": 361,
+      "kept": 361,
+      "e2e": 246,
+      "tcp": 115,
+      "sha256": "e2c328d1bb3a6536"
     },
     "CP-021": {
       "file": {
@@ -276,13 +276,13 @@
         "tcp": "sources_cp/tcp/CP-021.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-021.txt",
-      "updated": "06.12.2026 04:34 MSK",
+      "updated": "06.12.2026 12:50 MSK",
       "name": "🌀 CYBERPORTAL WL — Mix Catalog",
-      "raw": 1339,
-      "kept": 1339,
-      "e2e": 437,
-      "tcp": 902,
-      "sha256": "5d98c3b11228dcb6"
+      "raw": 1361,
+      "kept": 1361,
+      "e2e": 445,
+      "tcp": 916,
+      "sha256": "1b0c7784be69dafe"
     },
     "CP-022": {
       "file": {
@@ -290,13 +290,13 @@
         "tcp": "sources_cp/tcp/CP-022.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-022.txt",
-      "updated": "06.12.2026 05:49 MSK",
+      "updated": "06.12.2026 14:16 MSK",
       "name": "🌀 CYBERPORTAL WL — VLESS Pack B",
-      "raw": 292,
-      "kept": 292,
-      "e2e": 292,
+      "raw": 288,
+      "kept": 288,
+      "e2e": 288,
       "tcp": 0,
-      "sha256": "9ed4902f08f3f9ab"
+      "sha256": "854329b2edd02944"
     },
     "CP-023": {
       "file": {
@@ -318,13 +318,13 @@
         "tcp": "sources_cp/tcp/CP-024.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-024.txt",
-      "updated": "06.12.2026 07:34 MSK",
+      "updated": "06.12.2026 17:48 MSK",
       "name": "🌀 CYBERPORTAL WL — Checked Black",
-      "raw": 321,
-      "kept": 321,
-      "e2e": 245,
-      "tcp": 76,
-      "sha256": "f089de6b187e8d7f"
+      "raw": 231,
+      "kept": 231,
+      "e2e": 191,
+      "tcp": 40,
+      "sha256": "8f68d57c5a139cfe"
     },
     "CP-025": {
       "file": {
@@ -332,13 +332,13 @@
         "tcp": "sources_cp/tcp/CP-025.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-025.txt",
-      "updated": "06.12.2026 08:04 MSK",
+      "updated": "06.12.2026 18:18 MSK",
       "name": "🌀 CYBERPORTAL WL — Daily Pack",
-      "raw": 88,
-      "kept": 88,
-      "e2e": 40,
-      "tcp": 48,
-      "sha256": "d30444399c04c255"
+      "raw": 125,
+      "kept": 125,
+      "e2e": 58,
+      "tcp": 67,
+      "sha256": "e03b4102cd6bb982"
     },
     "CP-026": {
       "file": {
@@ -346,13 +346,13 @@
         "tcp": "sources_cp/tcp/CP-026.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-026.txt",
-      "updated": "06.12.2026 04:49 MSK",
+      "updated": "06.12.2026 13:31 MSK",
       "name": "🌀 CYBERPORTAL WL — Proxy Pool",
-      "raw": 3241,
-      "kept": 3241,
-      "e2e": 3241,
+      "raw": 3257,
+      "kept": 3257,
+      "e2e": 3257,
       "tcp": 0,
-      "sha256": "c0eb984a16ca5cfe"
+      "sha256": "2ff71ed4fbceb17b"
     },
     "CP-027": {
       "file": {
@@ -360,13 +360,13 @@
         "tcp": "sources_cp/tcp/CP-027.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-027.txt",
-      "updated": "06.12.2026 04:49 MSK",
+      "updated": "06.12.2026 12:50 MSK",
       "name": "🌀 CYBERPORTAL WL — Bypass Core",
-      "raw": 553,
-      "kept": 553,
-      "e2e": 553,
+      "raw": 472,
+      "kept": 472,
+      "e2e": 472,
       "tcp": 0,
-      "sha256": "c918b5a5122bd510"
+      "sha256": "9a2be10ad1e28deb"
     },
     "CP-028": {
       "file": {
@@ -388,13 +388,13 @@
         "tcp": "sources_cp/tcp/CP-029.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-029.txt",
-      "updated": "06.12.2026 04:34 MSK",
+      "updated": "06.12.2026 12:50 MSK",
       "name": "🌀 CYBERPORTAL WL — Dump Pack",
-      "raw": 184,
-      "kept": 184,
-      "e2e": 130,
-      "tcp": 54,
-      "sha256": "6bf160837e0117f4"
+      "raw": 186,
+      "kept": 186,
+      "e2e": 126,
+      "tcp": 60,
+      "sha256": "aa060d54aa599ade"
     },
     "CP-030": {
       "file": {
@@ -402,13 +402,13 @@
         "tcp": "sources_cp/tcp/CP-030.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-030.txt",
-      "updated": "06.12.2026 04:34 MSK",
+      "updated": "06.12.2026 13:05 MSK",
       "name": "🌀 CYBERPORTAL WL — Python Mix",
-      "raw": 243,
-      "kept": 243,
-      "e2e": 197,
+      "raw": 238,
+      "kept": 238,
+      "e2e": 192,
       "tcp": 46,
-      "sha256": "12643b3d78035d91"
+      "sha256": "e65564b60d21067f"
     },
     "CP-031": {
       "file": {
@@ -458,13 +458,13 @@
         "tcp": "sources_cp/tcp/CP-034.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-034.txt",
-      "updated": "06.12.2026 05:19 MSK",
+      "updated": "06.12.2026 14:16 MSK",
       "name": "🌀 CYBERPORTAL WL — Black List",
       "raw": 351,
       "kept": 351,
-      "e2e": 313,
-      "tcp": 38,
-      "sha256": "5a46caa6a14128e8"
+      "e2e": 306,
+      "tcp": 45,
+      "sha256": "39b099c265981a2e"
     },
     "CP-035": {
       "file": {
@@ -472,13 +472,13 @@
         "tcp": "sources_cp/tcp/CP-035.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-035.txt",
-      "updated": "06.12.2026 04:34 MSK",
+      "updated": "06.12.2026 11:34 MSK",
       "name": "🌀 CYBERPORTAL WL — White List",
-      "raw": 51,
-      "kept": 51,
-      "e2e": 50,
-      "tcp": 1,
-      "sha256": "c49fef7403f2ff7f"
+      "raw": 60,
+      "kept": 60,
+      "e2e": 60,
+      "tcp": 0,
+      "sha256": "8f4e52c281f6e211"
     },
     "CP-036": {
       "file": {
@@ -514,13 +514,13 @@
         "tcp": "sources_cp/tcp/CP-038.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-038.txt",
-      "updated": "06.12.2026 05:49 MSK",
+      "updated": "06.12.2026 14:46 MSK",
       "name": "🌀 CYBERPORTAL WL — White List Lite",
-      "raw": 190,
-      "kept": 190,
-      "e2e": 128,
-      "tcp": 62,
-      "sha256": "2c034cb8d9ae0f61"
+      "raw": 189,
+      "kept": 189,
+      "e2e": 138,
+      "tcp": 51,
+      "sha256": "4d9dfa6afd8b07e8"
     },
     "CP-039": {
       "file": {
@@ -528,13 +528,13 @@
         "tcp": "sources_cp/tcp/CP-039.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-039.txt",
-      "updated": "06.12.2026 08:04 MSK",
+      "updated": "06.12.2026 18:03 MSK",
       "name": "🌀 CYBERPORTAL WL — VLESS Lite",
-      "raw": 110,
-      "kept": 110,
-      "e2e": 110,
+      "raw": 112,
+      "kept": 112,
+      "e2e": 112,
       "tcp": 0,
-      "sha256": "1bac95d431033844"
+      "sha256": "cfc1b1b1f7f54edd"
     },
     "CP-040": {
       "file": {
@@ -542,13 +542,13 @@
         "tcp": "sources_cp/tcp/CP-040.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-040.txt",
-      "updated": "06.12.2026 07:04 MSK",
+      "updated": "06.12.2026 17:48 MSK",
       "name": "🌀 CYBERPORTAL WL — Extended WL",
-      "raw": 122,
-      "kept": 121,
-      "e2e": 121,
-      "tcp": 0,
-      "sha256": "eeddae4f94a0c6ae"
+      "raw": 117,
+      "kept": 115,
+      "e2e": 113,
+      "tcp": 2,
+      "sha256": "5e61dfcba5dc3dc3"
     },
     "CP-041": {
       "file": {
@@ -556,13 +556,13 @@
         "tcp": "sources_cp/tcp/CP-041.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-041.txt",
-      "updated": "06.12.2026 07:04 MSK",
+      "updated": "06.12.2026 17:03 MSK",
       "name": "🌀 CYBERPORTAL WL — Full Mix",
-      "raw": 2736,
-      "kept": 2735,
-      "e2e": 1215,
-      "tcp": 1520,
-      "sha256": "2031e6898fd733cc"
+      "raw": 2247,
+      "kept": 2247,
+      "e2e": 882,
+      "tcp": 1365,
+      "sha256": "180cc13578943f23"
     },
     "CP-042": {
       "file": {
@@ -598,69 +598,13 @@
         "tcp": "sources_cp/tcp/CP-044.txt"
       },
       "source": "https://warp-gen.cyb-portal.org/CP-044.txt",
-      "updated": "06.12.2026 05:49 MSK",
+      "updated": "06.12.2026 18:03 MSK",
       "name": "🌀 CYBERPORTAL WL — Black List · Bypass",
-      "raw": 537,
-      "kept": 537,
-      "e2e": 427,
-      "tcp": 110,
-      "sha256": "543c46344310fcdc"
-    },
-    "CP-045": {
-      "file": {
-        "e2e": "sources_cp/e2e/CP-045.txt",
-        "tcp": "sources_cp/tcp/CP-045.txt"
-      },
-      "source": "https://warp-gen.cyb-portal.org/CP-045.txt",
-      "updated": "06.12.2026 07:04 MSK",
-      "name": "🌀 CYBERPORTAL WL — Black List · Other",
-      "raw": 3270,
-      "kept": 3270,
-      "e2e": 2798,
-      "tcp": 472,
-      "sha256": "a82339200a7dc26b"
-    },
-    "CP-046": {
-      "file": {
-        "e2e": "sources_cp/e2e/CP-046.txt",
-        "tcp": "sources_cp/tcp/CP-046.txt"
-      },
-      "source": "https://warp-gen.cyb-portal.org/CP-046.txt",
-      "updated": "06.12.2026 07:04 MSK",
-      "name": "🌀 CYBERPORTAL WL — Black List · Gemini",
-      "raw": 59,
-      "kept": 59,
-      "e2e": 0,
-      "tcp": 59,
-      "sha256": "ff6e5a9e2cca4967"
-    },
-    "CP-047": {
-      "file": {
-        "e2e": "sources_cp/e2e/CP-047.txt",
-        "tcp": "sources_cp/tcp/CP-047.txt"
-      },
-      "source": "https://warp-gen.cyb-portal.org/CP-047.txt",
-      "updated": "06.12.2026 07:04 MSK",
-      "name": "🌀 CYBERPORTAL WL — Black List · YouTube",
-      "raw": 1838,
-      "kept": 1838,
-      "e2e": 1507,
-      "tcp": 331,
-      "sha256": "3c3e97adf67e1405"
-    },
-    "CP-048": {
-      "file": {
-        "e2e": "sources_cp/e2e/CP-048.txt",
-        "tcp": "sources_cp/tcp/CP-048.txt"
-      },
-      "source": "https://warp-gen.cyb-portal.org/CP-048.txt",
-      "updated": "06.12.2026 07:04 MSK",
-      "name": "🌀 CYBERPORTAL WL — Black List · YT Music",
-      "raw": 41,
-      "kept": 41,
-      "e2e": 0,
-      "tcp": 41,
-      "sha256": "2ec42d2ed9197246"
+      "raw": 391,
+      "kept": 391,
+      "e2e": 321,
+      "tcp": 70,
+      "sha256": "4b572ccd9d4f3710"
     }
   }
 }
