@@ -259,17 +259,13 @@ def is_vless_reality_vision(link: str) -> bool:
 
 
 def parse_proxy_lines(text: str) -> list[tuple[str, str]]:
-    """Возвращает список (прокси_ссылка, полная_строка) для VLESS+Reality+XTLS-Vision и Hysteria2."""
+    """Возвращает список (прокси_ссылка, полная_строка) для VLESS (любой транспорт) и Hysteria2."""
     result = []
     for line in text.splitlines():
         line = line.strip()
         if not line:
             continue
-        if line.startswith("vless://"):
-            link = line.split(maxsplit=1)[0].strip()
-            if link and is_vless_reality_vision(link):
-                result.append((link, line))
-        elif line.startswith("hysteria2://") or line.startswith("hy2://"):
+        if line.startswith(("vless://", "hysteria2://", "hy2://")):
             link = line.split(maxsplit=1)[0].strip()
             if link:
                 result.append((link, line))

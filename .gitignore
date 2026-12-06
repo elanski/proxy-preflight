@@ -1,0 +1,14 @@
+# CYBERPORTAL harvest (generated at runtime)
+sources_cp/
+links_cp.txt
+links_tcp_cp.txt
+configs/cp_merged.txt
+
+# local test artifacts
+.venv/
+__pycache__/
+*.pyc
+cfg_*.json
+sample_*.txt
+xray_dist/xray.exe
+xray_dist/xray.zip
