@@ -1,6 +1,6 @@
 # Verified proxy lists — NL
 
-Generated: 2026-12-06T23:52:07Z
+Generated: 2026-12-07T02:45:07Z
 Host: nl1.nodaroo.fun / 164.152.123.70 (Amsterdam)
 Checker: xray-knife, real tunnel, 50 workers; speed via Cloudflare 2 MB.
 
