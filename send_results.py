@@ -7,6 +7,24 @@ import requests
 BOT_TOKEN = os.environ["TG_BOT_TOKEN"]
 CHAT_ID = os.environ["TG_CHAT_ID"]
 OUTPUT_FILE = os.environ.get("OUTPUT_FILE", "configs/available")
+# A network call without a timeout can hang the whole job forever.
+HTTP_TIMEOUT_SECONDS = 30
+
+
+def _post(url: str, **kwargs):
+    """POST with a timeout, and an error that never carries the URL.
+
+    The URL contains the bot token, and requests puts the URL into the message
+    of every HTTPError/ConnectionError it raises - so the token used to end up
+    in the logs. The status (or the exception class) is what the caller needs.
+    """
+    try:
+        response = requests.post(url, timeout=HTTP_TIMEOUT_SECONDS, **kwargs)
+    except requests.RequestException as exc:
+        raise RuntimeError(f"Telegram request failed: {type(exc).__name__}") from None
+    if response.status_code >= 400:
+        raise RuntimeError(f"Telegram answered HTTP {response.status_code}")
+    return response
 
 
 def read_stats():
@@ -42,7 +60,7 @@ def main():
     live, total, updated, proto_counts, ru_count = read_stats()
 
     if live == 0:
-        requests.post(
+        _post(
             f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage",
             json={"chat_id": CHAT_ID, "text": f"❌ Proxy Preflight: нет живых прокси\n🕐 {updated or 'unknown'}"}
         )
@@ -57,18 +75,17 @@ def main():
     )
 
     with open(OUTPUT_FILE, "rb") as f:
-        r = requests.post(
+        _post(
             f"https://api.telegram.org/bot{BOT_TOKEN}/sendDocument",
             data={"chat_id": CHAT_ID, "caption": caption, "parse_mode": "HTML"},
             files={"document": ("proxies_live.txt", f, "text/plain")},
         )
-    r.raise_for_status()
     print(f"Sent file with {live} live proxies")
 
     ru_file = "configs/available_ru" if os.path.isfile("configs/available_ru") else "proxies_ru.txt"
     if ru_count > 0 and os.path.isfile(ru_file):
         with open(ru_file, "rb") as f:
-            requests.post(
+            _post(
                 f"https://api.telegram.org/bot{BOT_TOKEN}/sendDocument",
                 data={"chat_id": CHAT_ID,
                       "caption": f"🇷🇺 <b>RU proxies — {ru_count} live</b>\n🕐 {updated}",
