@@ -1,11 +1,11 @@
 # Proxy subscription check — ready lists
 
-Generated: 2026-12-06T23:51:56Z
+Generated: 2026-12-07T02:44:56Z
 Host: nl1.nodaroo.fun / public IP: 164.152.123.70
 Backend: xray-knife / sources: 1
-Tested: 39600 / live: 1141 (RU: 12, other: 1129) / dead: 32697 / duplicate exits: 5762
-Speed measured: 840 / download median: 36.932 Mbps / max: 2349.58 Mbps
-Duration: 3117.0 s
+Tested: 38625 / live: 1647 (RU: 11, other: 1636) / dead: 29185 / duplicate exits: 7793
+Speed measured: 789 / download median: 106.283 Mbps / max: 2155.503 Mbps
+Duration: 2952.2 s
 
 ## Files
 
