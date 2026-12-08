@@ -3,7 +3,7 @@
 """
 Чекер конфигов Hysteria 2 (hy2://, hysteria2://).
 Проверки по строгости аналогичны vless_checker: STRONG_STYLE_TEST (2 успешных из 3 к gstatic/generate_204),
-таймаут, макс. время ответа. Рабочие конфиги сохраняются в configs/hysteria.
+таймаут, макс. время ответа. Рабочие конфиги сохраняются в data/verified/hysteria.
 Бинарник Hysteria 2: HYSTERIA_PATH или hysteria в PATH; при отсутствии скачивается в .hysteria/.
 Запуск: python hysteria_checker.py [файл.txt]  (по умолчанию hys2.txt)
 """
@@ -128,7 +128,7 @@ HYSTERIA_CMD = _ensure_hysteria()
 HYSTERIA_STARTUP_WAIT = float(os.environ.get("HYSTERIA_STARTUP_WAIT", "5.0"))
 HYSTERIA_PORT_WAIT = float(os.environ.get("HYSTERIA_PORT_WAIT", "20.0"))
 HYSTERIA_STARTUP_POLL = float(os.environ.get("HYSTERIA_STARTUP_POLL_INTERVAL", "0.2"))
-OUTPUT_DIR = os.environ.get("HYSTERIA_OUTPUT_DIR", "configs")
+OUTPUT_DIR = os.environ.get("HYSTERIA_OUTPUT_DIR", "data/verified")
 OUTPUT_FILE = os.environ.get("HYSTERIA_OUTPUT_FILE", "hysteria")
 
 

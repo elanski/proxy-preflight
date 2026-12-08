@@ -12,7 +12,7 @@ concurrency:
 env:
   MODE: single
   OUTPUT_FILE: available_cp
-  OUTPUT_DIR: configs
+  OUTPUT_DIR: data/verified
   OUTPUT_ADD_DATE: 'false'
   MAX_WORKERS: 500
   EXPORT_FORMAT: txt
@@ -80,11 +80,11 @@ jobs:
 
       - name: TCP prefilter (non-E2E protocols)
         continue-on-error: true
-        run: python3 scripts/tcp_prefilter.py links_tcp_cp.txt configs/tcp_cp
+        run: python3 scripts/tcp_prefilter.py links_tcp_cp.txt data/proxies/tcp_cp
 
       - name: Merge CP E2E candidates
         run: |
-          mkdir -p configs
+          mkdir -p data/verified
           python3 - <<'PY'
           import os
           urls = [l.strip() for l in open('links_cp.txt') if l.strip() and not l.startswith('#')]
@@ -99,29 +99,29 @@ jobs:
                           if key and key not in seen:
                               seen.add(key)
                               out.append(key)
-          with open('configs/cp_merged.txt', 'w', encoding='utf-8') as f:
+          with open('data/verified/cp_merged.txt', 'w', encoding='utf-8') as f:
               f.write('\n'.join(out) + ('\n' if out else ''))
           print('CP E2E candidates:', len(out))
           PY
 
       - name: Xray full check
         run: |
-          TOTAL=$(wc -l < configs/cp_merged.txt 2>/dev/null || echo 0)
+          TOTAL=$(wc -l < data/verified/cp_merged.txt 2>/dev/null || echo 0)
           echo "CP candidates: $TOTAL"
-          if [ -s configs/cp_merged.txt ]; then
-            python3 -m lib.vless_checker configs/cp_merged.txt
+          if [ -s data/verified/cp_merged.txt ]; then
+            python3 -m lib.vless_checker data/verified/cp_merged.txt
           else
-            touch configs/available_cp
+            touch data/verified/available_cp
           fi
 
       - name: Filter RU proxies by CIDR
         run: |
           if [ -f cidrlist ] && [ -s cidrlist ]; then
-            python3 filter_cidr.py configs/available_cp configs/available_cp_ru --cidrlist cidrlist || \
-              cp configs/available_cp configs/available_cp_ru
+            python3 filter_cidr.py data/verified/available_cp data/verified/available_cp_ru --cidrlist cidrlist || \
+              cp data/verified/available_cp data/verified/available_cp_ru
           else
             echo "::warning::No cidrlist found, skipping RU filter"
-            cp configs/available_cp configs/available_cp_ru 2>/dev/null || true
+            cp data/verified/available_cp data/verified/available_cp_ru 2>/dev/null || true
           fi
 
       - name: Prepare header stats
@@ -129,14 +129,14 @@ jobs:
           python3 - <<'PY'
           import datetime, os
           now = datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC')
-          for fname in ['configs/available_cp', 'configs/available_cp_ru', 'configs/available_cp(top100)']:
+          for fname in ['data/verified/available_cp', 'data/verified/available_cp_ru', 'data/verified/available_cp(top100)']:
               if not os.path.isfile(fname):
                   continue
               with open(fname) as f:
                   lines = [l.strip() for l in f if l.strip() and not l.startswith('#')]
               total_in = 0
-              if os.path.isfile('configs/cp_merged.txt'):
-                  with open('configs/cp_merged.txt') as f:
+              if os.path.isfile('data/verified/cp_merged.txt'):
+                  with open('data/verified/cp_merged.txt') as f:
                       total_in = sum(1 for l in f if l.strip())
               with open(fname, 'w') as f:
                   f.write('# CYBERPORTAL CP — ' + str(len(lines)) + ' live / ' + str(total_in) + ' total (xray E2E)\n')
@@ -167,11 +167,11 @@ jobs:
               return out
 
           now = datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC')
-          cp = read('configs/available_cp')
-          main = read('configs/available')
+          cp = read('data/verified/available_cp')
+          main = read('data/verified/available')
           merged = merge(cp, main)          # CP first, main fills the rest
-          cp_ru = read('configs/available_cp_ru')
-          main_ru = read('configs/available_ru')
+          cp_ru = read('data/verified/available_cp_ru')
+          main_ru = read('data/verified/available_ru')
           merged_ru = merge(cp_ru, main_ru)
 
           def write(path, lines, label):
@@ -182,11 +182,11 @@ jobs:
                   for line in lines:
                       f.write(line + '\n')
 
-          write('configs/available_all', merged, 'CP + main')
-          write('configs/available_all_ru', merged_ru, 'CP RU + main RU')
-          for src, dst in (('configs/available_cp', 'configs/available_cp(top100)'),
-                           ('configs/available_cp_ru', 'configs/available_cp_ru(top100)'),
-                           ('configs/available_all', 'configs/available_all(top100)')):
+          write('data/verified/available_all', merged, 'CP + main')
+          write('data/verified/available_all_ru', merged_ru, 'CP RU + main RU')
+          for src, dst in (('data/verified/available_cp', 'data/verified/available_cp(top100)'),
+                           ('data/verified/available_cp_ru', 'data/verified/available_cp_ru(top100)'),
+                           ('data/verified/available_all', 'data/verified/available_all(top100)')):
               lines = read(src)
               with open(dst, 'w', encoding='utf-8') as f:
                   for line in lines[:100]:
@@ -199,11 +199,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add configs/available_cp "configs/available_cp(top100)" configs/available_cp_ru \
-                  "configs/available_cp_ru(top100)" configs/tcp_cp \
-                  configs/available_all configs/available_all_ru "configs/available_all(top100)" \
-                  scripts/fetch_cyberportal.py scripts/tcp_prefilter.py sources_cp.json || true
+          git add data/verified/available_cp "data/verified/available_cp(top100)" data/verified/available_cp_ru \
+                  "data/verified/available_cp_ru(top100)" data/proxies/tcp_cp \
+                  data/verified/available_all data/verified/available_all_ru "data/verified/available_all(top100)" \
+                  scripts/fetch_cyberportal.py scripts/tcp_prefilter.py data/subscriptions/sources_cp.json || true
           git diff --staged --quiet && echo "No changes" && exit 0
-          LIVE=$(wc -l < configs/available_cp 2>/dev/null || echo 0)
+          LIVE=$(wc -l < data/verified/available_cp 2>/dev/null || echo 0)
           git commit -m "chore: ${LIVE} live CYBERPORTAL CP proxies [cyberportal-check]"
           git push || { git pull --rebase --autostash -q origin main && git push; }

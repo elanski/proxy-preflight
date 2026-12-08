@@ -2,7 +2,7 @@
 """Собирает MTProto-ссылки из источников в sources.json.
 
 Читает ключ ``mtproto`` (список URL), выкачивает их и складывает все строки,
-похожие на MTProto-ссылку, в ``configs/mtproto_input.txt`` (по одной на строку).
+похожие на MTProto-ссылку, в ``data/proxies/mtproto_input.txt`` (по одной на строку).
 """
 from __future__ import annotations
 
@@ -19,8 +19,8 @@ MTPROTO_SCHEMES = (
     "http://t.me/socks",
 )
 UA = "Mozilla/5.0 (compatible; proxy-preflight/1.0)"
-SOURCES_FILE = "sources.json"
-OUT_FILE = "configs/mtproto_input.txt"
+SOURCES_FILE = "data/subscriptions/sources.json"
+OUT_FILE = "data/proxies/mtproto_input.txt"
 
 
 def collect() -> set[str]:

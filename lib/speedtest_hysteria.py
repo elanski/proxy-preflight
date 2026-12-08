@@ -2,8 +2,8 @@
 # -*- coding: utf-8 -*-
 """
 Speedtest для конфигов Hysteria 2 (hy2://, hysteria2://).
-Читает список из файла (например configs/hysteria), для каждого поднимает клиент Hysteria,
-измеряет задержку и/или скорость загрузки, сортирует и пишет в configs/hysteria_st и configs/hysteria_st(top100).
+Читает список из файла (например data/verified/hysteria), для каждого поднимает клиент Hysteria,
+измеряет задержку и/или скорость загрузки, сортирует и пишет в data/verified/hysteria_st и data/verified/hysteria_st(top100).
 Использует те же параметры SPEED_TEST_* что и speedtest_checker (latency / quick / full).
 """
 
@@ -229,10 +229,10 @@ def _load_lines(path: str) -> list[str]:
 
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("-")]
-    input_path = args[0] if args else os.path.join("configs", "hysteria")
+    input_path = args[0] if args else os.path.join("data/verified", "hysteria")
     if not os.path.isfile(input_path):
         console.print(f"[red]File ne najden: {input_path}[/red]")
-        console.print("Usage: python speedtest_hysteria.py [configs/hysteria]")
+        console.print("Usage: python speedtest_hysteria.py [data/verified/hysteria]")
         sys.exit(1)
 
     lines = _load_lines(input_path)
@@ -240,7 +240,7 @@ def main() -> None:
         console.print("[yellow]Net klyuchej v fajle.[/yellow]")
         sys.exit(0)
 
-    out_dir = os.environ.get("HYSTERIA_OUTPUT_DIR", OUTPUT_DIR or "configs")
+    out_dir = os.environ.get("HYSTERIA_OUTPUT_DIR", OUTPUT_DIR or "data/verified")
     base_name = Path(input_path).stem
     if base_name == "hysteria":
         out_name = "hysteria_st"

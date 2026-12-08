@@ -83,7 +83,7 @@ def _check(key: str) -> tuple[str, bool, str]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("links_file", help="file with file:// or http(s) source URLs")
-    ap.add_argument("output", nargs="?", default="configs/tcp_live")
+    ap.add_argument("output", nargs="?", default="data/proxies/tcp_live")
     ap.add_argument("--workers", type=int, default=150)
     ap.add_argument("--timeout", type=float, default=2.5)
     args = ap.parse_args()

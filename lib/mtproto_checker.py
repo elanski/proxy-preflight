@@ -10,7 +10,7 @@
   - стабильность (долю успешных подключений),
   - "джиттер" (разброс задержек между попытками).
 
-По результатам формируются файлы в директории OUTPUT_DIR (по умолчанию `configs`):
+По результатам формируются файлы в директории OUTPUT_DIR (по умолчанию `data/verified`):
   - mtproto          - все доступные и достаточно стабильные прокси,
                        отсортированные по комбинированному скору
   - mtproto(top100)  - топ-100 по скору (самые "быстрые и стабильные")
@@ -546,8 +546,8 @@ def main() -> None:
     # Сортируем по комбинированному скору (меньше - лучше)
     results.sort(key=lambda x: x[1])
 
-    # Пишем рядом с остальными конфигурациями (OUTPUT_DIR, по умолчанию configs)
-    output_dir = OUTPUT_DIR or "configs"
+    # Пишем рядом с остальными конфигурациями (OUTPUT_DIR, по умолчанию data/verified)
+    output_dir = OUTPUT_DIR or "data/verified"
     Path(output_dir).mkdir(parents=True, exist_ok=True)
     output_basename = os.environ.get("MTPROTO_OUTPUT_BASENAME", "").strip() or "mtproto"
     out_path = os.path.join(output_dir, output_basename)

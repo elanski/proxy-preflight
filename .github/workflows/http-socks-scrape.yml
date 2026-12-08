@@ -17,7 +17,7 @@ env:
   BIN_DIR: proxy-scraper-checker
   CONFIG: proxy-scraper-checker/config.toml
   OUT_DIR: proxy-scraper-checker/out
-  RESULT: http_socks_verified.txt
+  RESULT: data/proxies/http_socks_verified.txt
 
 jobs:
   scrape:

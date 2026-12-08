@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Iterable, Optional
 
 # Путь по умолчанию для SQLite-хранилища notworkers
-DB_PATH = Path("configs") / "notworkers.db"
+DB_PATH = Path("data/state") / "notworkers.db"
 
 # Формат времени: ISO-8601 UTC, чтобы сортировка по строке совпадала со временем
 DATETIME_FORMAT = "%Y-%m-%dT%H:%M:%SZ"
@@ -167,12 +167,12 @@ def get_stats(conn: sqlite3.Connection) -> NotworkersStats:
 
 
 def migrate_from_flat(
-    flat_path: Path | str = Path("configs") / "notworkers",
+    flat_path: Path | str = Path("data/state") / "notworkers",
     db_path: Path | str = DB_PATH,
     source: str = "flat",
 ) -> tuple[int, int]:
     """
-    Однократная/повторяемая миграция содержимого текстового configs/notworkers в SQLite.
+    Однократная/повторяемая миграция содержимого текстового data/state/notworkers в SQLite.
 
     Возвращает (inserted, updated).
     """
@@ -205,7 +205,7 @@ def migrate_from_flat(
 
 def export_to_flat(
     db_path: Path | str = DB_PATH,
-    flat_path: Path | str = Path("configs") / "notworkers_from_db",
+    flat_path: Path | str = Path("data/state") / "notworkers_from_db",
 ) -> int:
     """
     Экспортирует содержимое notworkers из БД в текстовый файл (по полю raw).

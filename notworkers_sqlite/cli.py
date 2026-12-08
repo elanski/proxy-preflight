@@ -15,7 +15,7 @@ from .store import (
 
 
 def cmd_migrate_from_flat(args: argparse.Namespace) -> None:
-    flat_path = Path(args.flat) if args.flat else Path("configs") / "notworkers"
+    flat_path = Path(args.flat) if args.flat else Path("data/state") / "notworkers"
     db_path = Path(args.db) if args.db else DB_PATH
     inserted, updated = migrate_from_flat(flat_path=flat_path, db_path=db_path)
     print(
@@ -45,7 +45,7 @@ def cmd_summary(args: argparse.Namespace) -> None:
 
 def cmd_export_flat(args: argparse.Namespace) -> None:
     db_path = Path(args.db) if args.db else DB_PATH
-    flat_path = Path(args.flat) if args.flat else Path("configs") / "notworkers_from_db"
+    flat_path = Path(args.flat) if args.flat else Path("data/state") / "notworkers_from_db"
     count = export_to_flat(db_path=db_path, flat_path=flat_path)
     print(
         f"Exported {count} records from SQLite '{db_path}' "
@@ -111,17 +111,17 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_migrate = subparsers.add_parser(
         "migrate-from-flat",
-        help="мигрировать текущий configs/notworkers в SQLite",
+        help="мигрировать текущий data/state/notworkers в SQLite",
     )
     p_migrate.add_argument(
         "--flat",
         type=str,
-        help="путь к исходному текстовому notworkers (по умолчанию configs/notworkers)",
+        help="путь к исходному текстовому notworkers (по умолчанию data/state/notworkers)",
     )
     p_migrate.add_argument(
         "--db",
         type=str,
-        help="путь к SQLite-БД (по умолчанию configs/notworkers.db)",
+        help="путь к SQLite-БД (по умолчанию data/state/notworkers.db)",
     )
     p_migrate.set_defaults(func=cmd_migrate_from_flat)
 
@@ -132,7 +132,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_summary.add_argument(
         "--db",
         type=str,
-        help="путь к SQLite-БД (по умолчанию configs/notworkers.db)",
+        help="путь к SQLite-БД (по умолчанию data/state/notworkers.db)",
     )
     p_summary.set_defaults(func=cmd_summary)
 
@@ -143,14 +143,14 @@ def build_parser() -> argparse.ArgumentParser:
     p_export.add_argument(
         "--db",
         type=str,
-        help="путь к SQLite-БД (по умолчанию configs/notworkers.db)",
+        help="путь к SQLite-БД (по умолчанию data/state/notworkers.db)",
     )
     p_export.add_argument(
         "--flat",
         type=str,
         help=(
             "путь к целевому текстовому файлу "
-            "(по умолчанию configs/notworkers_from_db)"
+            "(по умолчанию data/state/notworkers_from_db)"
         ),
     )
     p_export.set_defaults(func=cmd_export_flat)
@@ -162,7 +162,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_expire.add_argument(
         "--db",
         type=str,
-        help="путь к SQLite-БД (по умолчанию configs/notworkers.db)",
+        help="путь к SQLite-БД (по умолчанию data/state/notworkers.db)",
     )
     p_expire.add_argument(
         "--days",
@@ -179,7 +179,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_prune.add_argument(
         "--db",
         type=str,
-        help="путь к SQLite-БД (по умолчанию configs/notworkers.db)",
+        help="путь к SQLite-БД (по умолчанию data/state/notworkers.db)",
     )
     p_prune.add_argument(
         "--days",

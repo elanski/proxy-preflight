@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 env:
-  OUTPUT_DIR: configs
+  OUTPUT_DIR: data/verified
   MAX_WORKERS: 500
   CONNECT_TIMEOUT: 3
   MTPROTO_ATTEMPTS: 3
@@ -54,18 +54,18 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt -q
 
-      - name: Collect MTProto proxies from sources.json
+      - name: Collect MTProto proxies from data/subscriptions/sources.json
         run: python3 scripts/collect_mtproto_sources.py
 
       - name: Check MTProto proxies
         run: |
-          if [ ! -s configs/mtproto_input.txt ]; then
+          if [ ! -s data/proxies/mtproto_input.txt ]; then
             echo "No MTProto proxies to check"
             exit 0
           fi
-          TOTAL=$(wc -l < configs/mtproto_input.txt)
+          TOTAL=$(wc -l < data/proxies/mtproto_input.txt)
           echo "Checking $TOTAL MTProto proxies..."
-          python3 -m lib.mtproto_checker configs/mtproto_input.txt \
+          python3 -m lib.mtproto_checker data/proxies/mtproto_input.txt \
             --top-n ${{ env.MTPROTO_TOP_N }} \
             --attempts ${{ env.MTPROTO_ATTEMPTS }} \
             --min-success-rate ${{ env.MTPROTO_MIN_SUCCESS_RATE }} \
@@ -74,16 +74,16 @@ jobs:
 
       - name: Make top100
         run: |
-          if [ -f configs/mtproto ]; then
-            head -n 100 configs/mtproto > "configs/mtproto(top100)"
+          if [ -f data/verified/mtproto ]; then
+            head -n 100 data/verified/mtproto > "data/verified/mtproto(top100)"
           fi
 
       - name: Commit MTProto results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add configs/mtproto "configs/mtproto(top100)" configs/mtproto_input.txt || true
+          git add data/verified/mtproto "data/verified/mtproto(top100)" data/proxies/mtproto_input.txt || true
           git diff --staged --quiet && echo "No changes" && exit 0
-          MT=$(wc -l < configs/mtproto 2>/dev/null || echo 0)
+          MT=$(wc -l < data/verified/mtproto 2>/dev/null || echo 0)
           git commit -m "chore: ${MT} live MTProto proxies"
           git push || { git pull --rebase --autostash -q origin main && git push; }

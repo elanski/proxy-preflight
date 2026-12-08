@@ -2,7 +2,7 @@
 sources_cp/
 links_cp.txt
 links_tcp_cp.txt
-configs/cp_merged.txt
+data/verified/cp_merged.txt
 
 # local test artifacts
 .venv/

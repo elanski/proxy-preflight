@@ -6,7 +6,7 @@
 - Результат записывает в output файл
 
 Использование:
-  python filter_cidr.py input_proxies.txt proxies_ru.txt --cidrlist cidrlist
+  python filter_cidr.py data/proxies/input_proxies.txt proxies_ru.txt --cidrlist cidrlist
 """
 from __future__ import annotations
 

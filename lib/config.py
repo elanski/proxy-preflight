@@ -42,15 +42,15 @@ def _env_bool(key: str, default: bool) -> bool:
 
 # Основные настройки
 MODE = (_env("MODE", "single").strip().lower() or "single")
-LINKS_FILE = _env("LINKS_FILE", "links.txt")
+LINKS_FILE = _env("LINKS_FILE", "data/proxies/links.txt")
 DEFAULT_LIST_URL = _env("DEFAULT_LIST_URL", "https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/cidr")
 OUTPUT_FILE = _env("OUTPUT_FILE", "available")
 # Директория для сохранения результатов проверки (txt, top100)
-OUTPUT_DIR = _env("OUTPUT_DIR", "configs")
+OUTPUT_DIR = _env("OUTPUT_DIR", "data/verified")
 # Добавлять к имени файла дату и источник (OUTPUT_FILE без даты при false)
 OUTPUT_ADD_DATE = _env_bool("OUTPUT_ADD_DATE", False)
 # Файл с неактивными ключами (в OUTPUT_DIR): при старте ключи из него отсеиваются, после проверки нерабочие дополняют его с дедупликацией
-NOTWORKERS_FILE = os.path.join(OUTPUT_DIR, "notworkers")
+NOTWORKERS_FILE = os.environ.get("NOTWORKERS_FILE", os.path.join("data/state", "notworkers"))
 # Обновлять notworkers по результатам проверки (false = только читать для фильтра, не записывать)
 NOTWORKERS_UPDATE_ENABLED = _env_bool("NOTWORKERS_UPDATE_ENABLED", True)
 

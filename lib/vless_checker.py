@@ -109,7 +109,7 @@ def main():
     elif MODE == "merge":
         list_url = "merged"
         # `vless_checker.py` теперь живёт в `lib/`, поэтому `__file__` указывает на lib/.
-        # `links.txt` при этом лежит в корне репозитория, оттуда и берём по умолчанию.
+        # `data/proxies/links.txt` при этом лежит в корне репозитория, оттуда и берём по умолчанию.
         project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         links_path = (
             LINKS_FILE

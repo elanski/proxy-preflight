@@ -5,7 +5,7 @@
 Выход: файл с проверенными рабочими ссылками, пригодный для run_multi_socks.py
 
 Пример:
-  python proxy-preflight/run_from_subs.py --subs-file proxy-preflight/configs/sub.txt --validated-out proxy-preflight/configs/available_from_subs.txt
+  python proxy-preflight/run_from_subs.py --subs-file proxy-preflight/data/proxies/sub.txt --validated-out proxy-preflight/data/verified/available_from_subs.txt
 
 Логика:
 - Загружает по HTTP(S) каждый url из subs-file
@@ -166,8 +166,8 @@ def run_checker(input_file: str, validated_out: str) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Build proxies from subscriptions and validate them")
-    ap.add_argument("--subs-file", default="proxy-preflight/configs/sub.txt")
-    ap.add_argument("--validated-out", default="proxy-preflight/configs/available_from_subs.txt")
+    ap.add_argument("--subs-file", default="proxy-preflight/data/proxies/sub.txt")
+    ap.add_argument("--validated-out", default="proxy-preflight/data/verified/available_from_subs.txt")
     args = ap.parse_args()
 
     tmp = Path(args.validated_out).with_suffix(".raw.txt")

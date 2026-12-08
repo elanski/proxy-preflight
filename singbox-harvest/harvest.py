@@ -15,7 +15,7 @@
 
 Пример:
   python singbox-harvest/harvest.py --max-nodes 60 --workers 6 \\
-      --out-dir singbox-harvest/out
+      --out-dir data/verified
 
 CI: см. .github/workflows/singbox-harvest.yml
 """
@@ -293,7 +293,7 @@ def write_outputs(records: list[dict], out_dir: Path, top: int,
 
 def parse_args(argv=None) -> argparse.Namespace:
     ap = argparse.ArgumentParser(description=" sing-box harvester: RU / other subscription lists")
-    ap.add_argument("--sources", default=str(HERE / "sources.yaml"))
+    ap.add_argument("--sources", default=str(HERE.parent / "data" / "subscriptions" / "singbox_sources.yaml"))
     ap.add_argument("--out-dir", default=str(HERE / "out"))
     ap.add_argument("--max-nodes", type=int, default=80, help="максимум узлов к проверке (0 = все)")
     ap.add_argument("--per-category", type=int, default=0, help="лимит источников на категорию (0 = все)")
