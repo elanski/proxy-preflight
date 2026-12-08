@@ -15,7 +15,7 @@
 
 Пример:
   python singbox-harvest/harvest.py --max-nodes 60 --workers 6 \\
-      --out-dir singbox-harvest/out
+      --out-dir data/verified
 
 CI: см. .github/workflows/singbox-harvest.yml
 """

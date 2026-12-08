@@ -70,15 +70,18 @@ jobs:
             --max-nodes 800 --workers 30 --per-source 4 \
             --backend fast --prescan --retries 1 \
             --prune --prune-dead \
-            --out-dir singbox-harvest/out
+            --out-dir data/verified
 
       - name: Commit lists
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add singbox-harvest/out data/subscriptions/singbox_sources.yaml
+          git add data/verified/subscriptions_live.txt data/verified/subscriptions_other.txt \
+                  data/verified/subscriptions_ru.txt data/verified/subscriptions_top.txt \
+                  data/verified/singbox_report.json data/verified/singbox_source_stats.json \
+                  data/subscriptions/singbox_sources.yaml
           git diff --staged --quiet && echo "No changes" && exit 0
-          RU=$(grep -c . singbox-harvest/out/subscriptions_ru.txt 2>/dev/null || echo 0)
-          OTHER=$(grep -c . singbox-harvest/out/subscriptions_other.txt 2>/dev/null || echo 0)
+          RU=$(grep -c . data/verified/subscriptions_ru.txt 2>/dev/null || echo 0)
+          OTHER=$(grep -c . data/verified/subscriptions_other.txt 2>/dev/null || echo 0)
           git commit -m "chore(singbox-harvest): RU=$RU other=$OTHER live lists"
           git push || git push --force-with-lease

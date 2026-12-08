@@ -6,7 +6,7 @@ import requests
 
 BOT_TOKEN = os.environ["TG_BOT_TOKEN"]
 CHAT_ID = os.environ["TG_CHAT_ID"]
-OUTPUT_FILE = os.environ.get("OUTPUT_FILE", "configs/available")
+OUTPUT_FILE = os.environ.get("OUTPUT_FILE", "data/verified/available")
 
 
 def read_stats():
@@ -28,7 +28,7 @@ def read_stats():
                     proto_counts[proto] = proto_counts.get(proto, 0) + 1
     except FileNotFoundError:
         pass
-    for ru_path in ("configs/available_ru", "proxies_ru.txt"):
+    for ru_path in ("data/verified/available_ru", "proxies_ru.txt"):
         try:
             with open(ru_path) as f:
                 ru_count = sum(1 for l in f if l.strip() and not l.strip().startswith("#"))
@@ -65,7 +65,7 @@ def main():
     r.raise_for_status()
     print(f"Sent file with {live} live proxies")
 
-    ru_file = "configs/available_ru" if os.path.isfile("configs/available_ru") else "proxies_ru.txt"
+    ru_file = "data/verified/available_ru" if os.path.isfile("data/verified/available_ru") else "proxies_ru.txt"
     if ru_count > 0 and os.path.isfile(ru_file):
         with open(ru_file, "rb") as f:
             requests.post(

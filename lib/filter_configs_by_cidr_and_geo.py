@@ -153,7 +153,7 @@ def main() -> int:
         default="",
         help="Optional path for geo_only = output_geo - output_cidr_geo (dedup by normalize_proxy_link).",
     )
-    parser.add_argument("--geo-cache-file", default="configs/geoip_cache.json", help="JSON cache file: ip -> countryCode")
+    parser.add_argument("--geo-cache-file", default="data/state/geoip_cache.json", help="JSON cache file: ip -> countryCode")
     parser.add_argument("--geo-api-url", default="http://ip-api.com/json/{ip}?fields=countryCode,status,message")
     parser.add_argument("--geo-timeout", type=float, default=5.0)
     parser.add_argument("--geo-delay", type=float, default=0.25, help="Delay (seconds) before each ip-api request (sequential mode).")

@@ -16,7 +16,7 @@ env:
   MODE: merge
   LINKS_FILE: data/proxies/links.txt
   OUTPUT_FILE: available
-  OUTPUT_DIR: configs
+  OUTPUT_DIR: data/verified
   OUTPUT_ADD_DATE: 'false'
   MAX_WORKERS: 700
   EXPORT_FORMAT: txt
@@ -126,7 +126,7 @@ jobs:
       - name: Restore notworkers DB cache
         uses: actions/cache@v4
         with:
-          path: configs/notworkers.db
+          path: data/state/notworkers.db
           key: notworkers-db-${{ github.ref_name }}-${{ github.run_id }}
           restore-keys: |
             notworkers-db-${{ github.ref_name }}-
@@ -216,9 +216,9 @@ jobs:
           print('Added ' + str(len(tg_files)) + ' TG channel files to data/proxies/links.txt')
           "
 
-      - name: Merge all proxy sources into configs/merged_xray.txt
+      - name: Merge all proxy sources into data/verified/merged_xray.txt
         run: |
-          mkdir -p configs
+          mkdir -p data/verified
           python3 -c "
           import os, re, base64, glob
           from urllib.parse import urlparse, parse_qs
@@ -281,10 +281,10 @@ jobs:
 
           vless_count = sum(1 for p in proxies if p.startswith('vless://'))
           hy2_count = sum(1 for p in proxies if p.startswith('hysteria2://') or p.startswith('hy2://'))
-          os.makedirs('configs', exist_ok=True)
-          with open('configs/merged_xray.txt', 'w') as f:
+          os.makedirs('data/verified', exist_ok=True)
+          with open('data/verified/merged_xray.txt', 'w') as f:
               f.write('\n'.join(proxies))
-          print('Merged ' + str(len(proxies)) + ' proxies -> configs/merged_xray.txt (vless=' + str(vless_count) + ' hy2=' + str(hy2_count) + ')')
+          print('Merged ' + str(len(proxies)) + ' proxies -> data/verified/merged_xray.txt (vless=' + str(vless_count) + ' hy2=' + str(hy2_count) + ')')
           "
 
       - name: Filter known-bad proxies (notworkers DB)
@@ -297,14 +297,14 @@ jobs:
           except ImportError:
               print('notworkers_sqlite not available, skipping filter')
               exit(0)
-          db_path = 'configs/notworkers.db'
+          db_path = 'data/state/notworkers.db'
           if not os.path.isfile(db_path):
               print('No notworkers.db yet, skipping filter')
               exit(0)
           conn = init_db(db_path)
           stats = get_stats(conn)
           print('notworkers DB: ' + str(stats.total) + ' known-bad entries')
-          src = 'configs/merged_xray.txt'
+          src = 'data/verified/merged_xray.txt'
           if not os.path.isfile(src):
               exit(0)
           with open(src) as f:
@@ -353,7 +353,7 @@ jobs:
           BASE_PORT: ${{ env.BASE_PORT }}
           MODE: single
           OUTPUT_FILE: available_phase1_candidates
-          OUTPUT_DIR: configs
+          OUTPUT_DIR: data/verified
           EXPORT_FORMAT: txt
           ENABLE_CACHE: 'false'
           NOTWORKERS_UPDATE_ENABLED: 'false'
@@ -361,17 +361,17 @@ jobs:
           CHECKER_DIAG_FAILURE_TOP_N: '5'
           TRANSIENT_RETRY_COUNT: '1'
         run: |
-          mkdir -p configs
-          rm -f configs/available_phase1_candidates || true
-          TOTAL=$(wc -l < configs/merged_xray.txt 2>/dev/null || echo 0)
+          mkdir -p data/verified
+          rm -f data/verified/available_phase1_candidates || true
+          TOTAL=$(wc -l < data/verified/merged_xray.txt 2>/dev/null || echo 0)
           echo "Phase 1: fast screen of $TOTAL proxies..."
-          if [ -s configs/merged_xray.txt ]; then
-            python3 -m lib.vless_checker configs/merged_xray.txt
+          if [ -s data/verified/merged_xray.txt ]; then
+            python3 -m lib.vless_checker data/verified/merged_xray.txt
           else
             echo "No proxies to check"
-            touch configs/available_phase1_candidates
+            touch data/verified/available_phase1_candidates
           fi
-          CANDIDATES=$(wc -l < configs/available_phase1_candidates 2>/dev/null || echo 0)
+          CANDIDATES=$(wc -l < data/verified/available_phase1_candidates 2>/dev/null || echo 0)
           echo "Phase 1 done: $CANDIDATES candidates -> phase 2"
 
       - name: Xray full strong (phase 2)
@@ -403,47 +403,47 @@ jobs:
           BASE_PORT: ${{ env.BASE_PORT }}
           MODE: single
           OUTPUT_FILE: available
-          OUTPUT_DIR: configs
+          OUTPUT_DIR: data/verified
           EXPORT_FORMAT: txt
           ENABLE_CACHE: 'false'
           NOTWORKERS_UPDATE_ENABLED: ${{ env.NOTWORKERS_UPDATE_ENABLED }}
         run: |
-          CANDIDATES=$(wc -l < configs/available_phase1_candidates 2>/dev/null || echo 0)
+          CANDIDATES=$(wc -l < data/verified/available_phase1_candidates 2>/dev/null || echo 0)
           echo "Phase 2: full strong check of $CANDIDATES candidates..."
-          if [ -s configs/available_phase1_candidates ]; then
-            python3 -m lib.vless_checker configs/available_phase1_candidates
+          if [ -s data/verified/available_phase1_candidates ]; then
+            python3 -m lib.vless_checker data/verified/available_phase1_candidates
           else
             echo "No phase1 candidates for full check"
-            touch configs/available
+            touch data/verified/available
           fi
 
       - name: Prune notworkers DB
         run: |
-          if [ -f "configs/notworkers.db" ]; then
-            python3 -m notworkers_sqlite.cli prune --db configs/notworkers.db --days 14 --max-rows 50000
+          if [ -f "data/state/notworkers.db" ]; then
+            python3 -m notworkers_sqlite.cli prune --db data/state/notworkers.db --days 14 --max-rows 50000
           fi
 
       - name: Filter RU proxies by CIDR
         run: |
           if [ -f cidrlist ] && [ -s cidrlist ]; then
-            python3 filter_cidr.py configs/available configs/available_ru --cidrlist cidrlist || \
-              cp configs/available configs/available_ru
+            python3 filter_cidr.py data/verified/available data/verified/available_ru --cidrlist cidrlist || \
+              cp data/verified/available data/verified/available_ru
           else
             echo "::warning::No cidrlist found, skipping RU filter"
           fi
 
       - name: Make top100
         run: |
-          if [ -f configs/available ]; then
-            head -n 100 configs/available > "configs/available(top100)"
+          if [ -f data/verified/available ]; then
+            head -n 100 data/verified/available > "data/verified/available(top100)"
             echo "Top 100 written"
           fi
 
       - name: Add GeoIP comments
         run: |
-          if [ -s configs/available ]; then
+          if [ -s data/verified/available ]; then
             STRIP_VPN_COMMENTS_FAST=1 AUTO_COMMENT="${{ env.AUTO_COMMENT }}" \
-              python3 lib/strip_vpn_comments.py configs/available -o configs/available
+              python3 lib/strip_vpn_comments.py data/verified/available -o data/verified/available
           fi
 
       - name: Prepare header stats
@@ -451,14 +451,14 @@ jobs:
           python3 -c "
           import datetime, os
           now = datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC')
-          for fname in ['configs/available', 'configs/available_ru', 'configs/available(top100)']:
+          for fname in ['data/verified/available', 'data/verified/available_ru', 'data/verified/available(top100)']:
               if not os.path.isfile(fname):
                   continue
               with open(fname) as f:
                   lines = [l.strip() for l in f if l.strip() and not l.startswith('#')]
               total_in = 0
-              if os.path.isfile('configs/merged_xray.txt'):
-                  with open('configs/merged_xray.txt') as f:
+              if os.path.isfile('data/verified/merged_xray.txt'):
+                  with open('data/verified/merged_xray.txt') as f:
                       total_in = sum(1 for l in f if l.strip())
               with open(fname, 'w') as f:
                   label = os.path.basename(fname)
@@ -475,18 +475,18 @@ jobs:
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
-          OUTPUT_FILE: configs/available
+          OUTPUT_FILE: data/verified/available
         run: python3 send_results.py
 
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add configs/available "configs/available(top100)" configs/available_ru \
+          git add data/verified/available "data/verified/available(top100)" data/verified/available_ru \
                   data/subscriptions/sources_tg/ data/proxies/links.txt cidrlist \
                   send_results.py data/subscriptions/sources.json requirements.txt \
                   filter_cidr.py strip_comments.py notworkers_sqlite/ lib/ || true
           git diff --staged --quiet && echo "No changes" && exit 0
-          LIVE=$(wc -l < configs/available 2>/dev/null || echo 0)
+          LIVE=$(wc -l < data/verified/available 2>/dev/null || echo 0)
           git commit -m "chore: ${LIVE} live proxies [nightly-check E2E]"
           git push || { git pull --rebase --autostash -q origin main && git push; }

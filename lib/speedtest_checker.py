@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Speedtest уже проверенных конфигов (второй уровень).
-Читает список из файла (например configs/available), для каждого ключа измеряет задержку/скорость
+Читает список из файла (например data/verified/available), для каждого ключа измеряет задержку/скорость
 (не более SPEED_TEST_TIMEOUT секунд на конфиг), сортирует по скорости и пишет в файлы с суффиксом _st.
 Управление: SPEED_TEST_ENABLED, SPEED_TEST_TIMEOUT, SPEED_TEST_METRIC, SPEED_TEST_OUTPUT.
 """
@@ -112,7 +112,7 @@ def main() -> None:
 
     args = [a for a in sys.argv[1:] if not a.startswith("-")]
     if not args:
-        console.print("[red]Укажите файл со списком конфигов, например:[/red] python speedtest_checker.py configs/available")
+        console.print("[red]Укажите файл со списком конфигов, например:[/red] python speedtest_checker.py data/verified/available")
         sys.exit(1)
     input_path = args[0]
     if not os.path.isfile(input_path):
@@ -137,7 +137,7 @@ def main() -> None:
 
     base_name = Path(input_path).stem
     out_name = f"{base_name}_st"
-    out_dir = OUTPUT_DIR or "configs"
+    out_dir = OUTPUT_DIR or "data/verified"
     output_path = os.path.join(out_dir, out_name)
     Path(out_dir).mkdir(parents=True, exist_ok=True)
 

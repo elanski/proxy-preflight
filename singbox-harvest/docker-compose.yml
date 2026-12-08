@@ -6,6 +6,6 @@ services:
     container_name: proxy-preflight-harvester
     restart: "no"
     volumes:
-      - ./out:/app/singbox-harvest/out
+      - ../data/verified:/app/data/verified
     command: ["--max-nodes", "800", "--backend", "fast", "--prescan",
-              "--out-dir", "singbox-harvest/out"]
+              "--out-dir", "data/verified"]

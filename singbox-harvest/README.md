@@ -26,7 +26,7 @@
 ```bash
 pip install -r requirements.txt
 python singbox-harvest/harvest.py --max-nodes 60 --workers 6 \
-    --out-dir singbox-harvest/out
+    --out-dir data/verified
 ```
 
 ## GitHub Actions — полностью автономно
@@ -54,7 +54,7 @@ docker compose up --build
 ```
 
 Контейнер содержит зафиксированный xray-knife v11.5.1 и Python-deps,
-списки пишутся в `singbox-harvest/out` через volume.
+списки пишутся в `data/verified` через volume.
 
 ## Источники: 829 (98 RU + 731 other)
 
@@ -103,8 +103,8 @@ DK2 и прямого поиска по GitHub. Крупнейшие свежи�
 Списки доступны по прямым ссылкам:
 
 ```
-https://raw.githubusercontent.com/elanski/proxy-preflight/main/singbox-harvest/out/subscriptions_ru.txt
-https://raw.githubusercontent.com/elanski/proxy-preflight/main/singbox-harvest/out/subscriptions_other.txt
+https://raw.githubusercontent.com/elanski/proxy-preflight/main/data/verified/subscriptions_ru.txt
+https://raw.githubusercontent.com/elanski/proxy-preflight/main/data/verified/subscriptions_other.txt
 ```
 
 ## Источники

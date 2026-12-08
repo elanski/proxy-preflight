@@ -9,7 +9,7 @@
 
 Использование:
   python -m lib.filter_excluded_endpoints [входной_файл]
-  EXCLUDE_ENDPOINTS="example.com:443" python -m lib.filter_excluded_endpoints configs/merged_xray.txt
+  EXCLUDE_ENDPOINTS="example.com:443" python -m lib.filter_excluded_endpoints data/verified/merged_xray.txt
 Без аргумента - stdin. Результат - stdout или файл UTF-8 (-o), как у lib.filter_docker_configs
 (на Windows перенаправление `> файл` может портить комментарии к URL с эмодзи).
 """
@@ -137,7 +137,7 @@ def main() -> None:
         exact_endpoints, hosts_only = _parse_exclude_lines(var_content.splitlines())
         filter_source = "переменная EXCLUDE_ENDPOINTS"
     else:
-        filepath = os.environ.get("EXCLUDE_ENDPOINTS_FILE", "configs/exclude_endpoints").strip()
+        filepath = os.environ.get("EXCLUDE_ENDPOINTS_FILE", "data/subscriptions/exclude_endpoints").strip()
         exact_endpoints, hosts_only = load_exclude_set_from_file(filepath)
         filter_source = f"файл {filepath}" if filepath else "не задан"
 

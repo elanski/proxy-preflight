@@ -103,7 +103,7 @@ jobs:
 
       - name: Collect VLESS+Reality+XTLS-Vision proxies (no check)
         run: |
-          mkdir -p configs
+          mkdir -p data/verified
           python3 -c "
           import os, re, base64
           from urllib.parse import urlparse, parse_qs
@@ -166,7 +166,7 @@ jobs:
 
           vless_count = sum(1 for p in proxies if p.startswith('vless://'))
           hy2_count = sum(1 for p in proxies if p.startswith('hysteria2://') or p.startswith('hy2://'))
-          os.makedirs('configs', exist_ok=True)
+          os.makedirs('data/verified', exist_ok=True)
           with open('data/proxies/VLESS+Reality+XTLS', 'w') as f:
               f.write('\n'.join(proxies))
           print('Collected ' + str(len(proxies)) + ' proxies -> data/proxies/VLESS+Reality+XTLS (vless=' + str(vless_count) + ' hy2=' + str(hy2_count) + ')')

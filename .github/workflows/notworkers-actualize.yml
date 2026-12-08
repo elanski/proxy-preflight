@@ -11,7 +11,7 @@ concurrency:
 
 env:
   MODE: notworkers
-  OUTPUT_DIR: configs
+  OUTPUT_DIR: data/verified
   OUTPUT_FILE: notworkers_alive
   MAX_WORKERS: 500
   XRAY_PATH: xray_dist/xray
@@ -88,7 +88,7 @@ jobs:
       - name: Restore notworkers DB cache
         uses: actions/cache@v4
         with:
-          path: configs/notworkers.db
+          path: data/state/notworkers.db
           key: notworkers-db-${{ github.ref_name }}-${{ github.run_id }}
           restore-keys: |
             notworkers-db-${{ github.ref_name }}-
@@ -99,7 +99,7 @@ jobs:
           MODE: notworkers
           XRAY_PATH: xray_dist/xray
           MAX_WORKERS: 500
-          OUTPUT_DIR: configs
+          OUTPUT_DIR: data/verified
           OUTPUT_FILE: notworkers_alive
           NOTWORKERS_UPDATE_ENABLED: 'true'
           TEST_URLS: http://www.google.com/generate_204,http://www.cloudflare.com/cdn-cgi/trace
@@ -134,21 +134,21 @@ jobs:
           EXPORT_FORMAT: txt
           ENABLE_CACHE: 'false'
         run: |
-          mkdir -p configs
+          mkdir -p data/verified
           echo "Running notworkers actualize..."
           python3 -m lib.vless_checker --mode notworkers
 
       - name: Check if any alive proxies found and add back to available
         run: |
-          if [ -f "configs/notworkers_alive" ] && [ -s "configs/notworkers_alive" ]; then
-            ALIVE_COUNT=$(wc -l < configs/notworkers_alive)
+          if [ -f "data/state/notworkers_alive" ] && [ -s "data/state/notworkers_alive" ]; then
+            ALIVE_COUNT=$(wc -l < data/state/notworkers_alive)
             echo "Found $ALIVE_COUNT proxies that came back alive"
-            if [ -f "configs/available" ]; then
-              cat configs/notworkers_alive >> configs/available
-              echo "Added alive proxies back to configs/available"
+            if [ -f "data/verified/available" ]; then
+              cat data/state/notworkers_alive >> data/verified/available
+              echo "Added alive proxies back to data/verified/available"
             else
-              cp configs/notworkers_alive configs/available
-              echo "Created configs/available from alive proxies"
+              cp data/state/notworkers_alive data/verified/available
+              echo "Created data/verified/available from alive proxies"
             fi
           else
             echo "No alive proxies found in notworkers DB"
@@ -156,8 +156,8 @@ jobs:
 
       - name: Prune notworkers DB
         run: |
-          if [ -f "configs/notworkers.db" ]; then
-            python3 -m notworkers_sqlite.cli prune --db configs/notworkers.db --days 14 --max-rows 50000
+          if [ -f "data/state/notworkers.db" ]; then
+            python3 -m notworkers_sqlite.cli prune --db data/state/notworkers.db --days 14 --max-rows 50000
             echo "notworkers DB pruned"
           fi
 
@@ -165,8 +165,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add configs/available configs/notworkers.db notworkers_sqlite/ lib/ || true
+          git add data/verified/available data/state/notworkers.db notworkers_sqlite/ lib/ || true
           git diff --staged --quiet && echo "No changes" && exit 0
-          ALIVE=$(wc -l < configs/notworkers_alive 2>/dev/null || echo 0)
+          ALIVE=$(wc -l < data/state/notworkers_alive 2>/dev/null || echo 0)
           git commit -m "chore: actualize notworkers (${ALIVE} recovered) [notworkers-actualize]"
           git push || { git pull --rebase --autostash -q origin main && git push; }
