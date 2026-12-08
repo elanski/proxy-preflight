@@ -109,5 +109,5 @@ https://raw.githubusercontent.com/elanski/proxy-preflight/main/singbox-harvest/o
 
 ## Источники
 
-Правятся в `singbox-harvest/sources.yaml`, категории `ru` и `other`. Источники
+Правятся в `data/subscriptions/singbox_sources.yaml`, категории `ru` и `other`. Источники
 должны отдавать plain/base64/clash-подписки с URI прокси.

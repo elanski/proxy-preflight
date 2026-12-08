@@ -80,7 +80,7 @@ jobs:
 
       - name: TCP prefilter (non-E2E protocols)
         continue-on-error: true
-        run: python3 scripts/tcp_prefilter.py links_tcp_cp.txt configs/tcp_cp
+        run: python3 scripts/tcp_prefilter.py links_tcp_cp.txt data/proxies/tcp_cp
 
       - name: Merge CP E2E candidates
         run: |
@@ -200,9 +200,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add configs/available_cp "configs/available_cp(top100)" configs/available_cp_ru \
-                  "configs/available_cp_ru(top100)" configs/tcp_cp \
+                  "configs/available_cp_ru(top100)" data/proxies/tcp_cp \
                   configs/available_all configs/available_all_ru "configs/available_all(top100)" \
-                  scripts/fetch_cyberportal.py scripts/tcp_prefilter.py sources_cp.json || true
+                  scripts/fetch_cyberportal.py scripts/tcp_prefilter.py data/subscriptions/sources_cp.json || true
           git diff --staged --quiet && echo "No changes" && exit 0
           LIVE=$(wc -l < configs/available_cp 2>/dev/null || echo 0)
           git commit -m "chore: ${LIVE} live CYBERPORTAL CP proxies [cyberportal-check]"

@@ -3,9 +3,9 @@
 Убирает комментарии из VPN-конфигов и добавляет GeoIP флаг страны.
 
 Использование:
-  python strip_comments.py proxies_live.txt -o proxies_live.txt
-  python strip_comments.py proxies_live.txt --fast  # только убрать комментарии, без GeoIP
-  AUTO_COMMENT=" verified · proxy-preflight" python strip_comments.py proxies_live.txt
+  python strip_comments.py data/proxies/proxies_live.txt -o data/proxies/proxies_live.txt
+  python strip_comments.py data/proxies/proxies_live.txt --fast  # только убрать комментарии, без GeoIP
+  AUTO_COMMENT=" verified · proxy-preflight" python strip_comments.py data/proxies/proxies_live.txt
 """
 import argparse
 import json

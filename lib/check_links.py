@@ -1,4 +1,4 @@
-"""Fetch links from links.txt: file update date (GitHub API or Last-Modified) and line count."""
+"""Fetch links from data/proxies/links.txt: file update date (GitHub API or Last-Modified) and line count."""
 import json
 import re
 import time
@@ -114,7 +114,7 @@ def main():
     import os
 
     p = argparse.ArgumentParser(description="Check sources: last update date and config count (non-empty lines).")
-    p.add_argument("--in", dest="in_file", default="links.txt", help="Input file with one URL per line.")
+    p.add_argument("--in", dest="in_file", default="data/proxies/links.txt", help="Input file with one URL per line.")
     p.add_argument("--out", dest="out_file", default="", help="Output markdown file. If empty, prints to stdout.")
     args = p.parse_args()
 

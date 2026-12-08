@@ -37,8 +37,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add configs/sub.txt configs/sub_ru.txt configs/proxies_raw.txt
+          git add data/proxies/sub.txt data/proxies/sub_ru.txt data/proxies/proxies_raw.txt
           git diff --staged --quiet && echo "No changes" && exit 0
-          TOTAL=$(wc -l < configs/proxies_raw.txt 2>/dev/null || echo 0)
+          TOTAL=$(wc -l < data/proxies/proxies_raw.txt 2>/dev/null || echo 0)
           git commit -m "chore: update subscription (${TOTAL} proxies)"
           git push || { git pull --rebase --autostash -q origin main && git push; }

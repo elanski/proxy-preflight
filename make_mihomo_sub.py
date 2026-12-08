@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
 Собирает прокси из WhitePrime/xraycheck/configs и генерирует:
-1. sub.txt — base64-подписка (для mihomo/clash/v2rayNG)
-2. sub_ru.txt — только RU прокси (white-list_available) в base64
-3. proxies_raw.txt — сырые прокси (один на строку)
+1. data/proxies/sub.txt — base64-подписка (для mihomo/clash/v2rayNG)
+2. data/proxies/sub_ru.txt — только RU прокси (white-list_available) в base64
+3. data/proxies/proxies_raw.txt — сырые прокси (один на строку)
 """
 import urllib.request
 import base64
@@ -71,23 +71,23 @@ def main():
     print(f"RU: {len(ru_proxies)} proxies")
 
     # Write raw (NO comments — mihomo/clash needs plain proxy list)
-    with open("configs/proxies_raw.txt", "w") as f:
+    with open("data/proxies/proxies_raw.txt", "w") as f:
         for p in all_proxies:
             f.write(p + "\n")
-    print(f"\nWrote configs/proxies_raw.txt ({len(all_proxies)} proxies)")
+    print(f"\nWrote data/proxies/proxies_raw.txt ({len(all_proxies)} proxies)")
 
     # Write base64 sub (all)
     sub = to_base64_sub(all_proxies)
-    with open("configs/sub.txt", "w") as f:
+    with open("data/proxies/sub.txt", "w") as f:
         f.write(sub)
-    print(f"Wrote configs/sub.txt (base64, {len(all_proxies)} proxies)")
+    print(f"Wrote data/proxies/sub.txt (base64, {len(all_proxies)} proxies)")
 
     # Write base64 sub (RU)
     if ru_proxies:
         sub_ru = to_base64_sub(ru_proxies)
-        with open("configs/sub_ru.txt", "w") as f:
+        with open("data/proxies/sub_ru.txt", "w") as f:
             f.write(sub_ru)
-        print(f"Wrote configs/sub_ru.txt (base64 RU, {len(ru_proxies)} proxies)")
+        print(f"Wrote data/proxies/sub_ru.txt (base64 RU, {len(ru_proxies)} proxies)")
 
     print(f"\nDone! Updated: {now}")
     print("\nSubscription URLs (after push to GitHub):")

@@ -14,7 +14,7 @@ concurrency:
 
 env:
   MODE: merge
-  LINKS_FILE: links.txt
+  LINKS_FILE: data/proxies/links.txt
   OUTPUT_FILE: available
   OUTPUT_DIR: configs
   OUTPUT_ADD_DATE: 'false'
@@ -185,13 +185,13 @@ jobs:
           async def scrape():
               client = TelegramClient(StringSession(SESSION), API_ID, API_HASH)
               await client.start()
-              os.makedirs('sources_tg', exist_ok=True)
+              os.makedirs('data/subscriptions/sources_tg', exist_ok=True)
               for channel in CHANNELS:
                   configs = set()
                   try:
                       async for msg in client.iter_messages(channel, limit=500):
                           configs |= extract(msg)
-                      with open(f'sources_tg/{channel}.txt', 'w') as f:
+                      with open(f'data/subscriptions/sources_tg/{channel}.txt', 'w') as f:
                           f.write('\n'.join(sorted(configs)))
                       print(f'{channel}: {len(configs)} configs')
                   except Exception as e:
@@ -200,20 +200,20 @@ jobs:
           asyncio.run(scrape())
           "
 
-      - name: Add TG channel files to links.txt
+      - name: Add TG channel files to data/proxies/links.txt
         run: |
           python3 -c "
           import os, glob
-          tg_files = glob.glob('sources_tg/*.txt')
+          tg_files = glob.glob('data/subscriptions/sources_tg/*.txt')
           if not tg_files:
               print('No TG source files found')
               exit(0)
-          with open('links.txt', 'a') as out:
+          with open('data/proxies/links.txt', 'a') as out:
               out.write('\n# === telegram_channels ===\n')
               for fname in sorted(tg_files):
                   abs_path = os.path.abspath(fname)
                   out.write('file://' + abs_path + '\n')
-          print('Added ' + str(len(tg_files)) + ' TG channel files to links.txt')
+          print('Added ' + str(len(tg_files)) + ' TG channel files to data/proxies/links.txt')
           "
 
       - name: Merge all proxy sources into configs/merged_xray.txt
@@ -255,7 +255,7 @@ jobs:
 
           import urllib.request, urllib.error
           proxies, seen = [], set()
-          with open('links.txt') as f:
+          with open('data/proxies/links.txt') as f:
               urls = [l.strip() for l in f if l.strip() and not l.startswith('#')]
 
           for url in urls:
@@ -483,8 +483,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add configs/available "configs/available(top100)" configs/available_ru \
-                  sources_tg/ links.txt cidrlist \
-                  send_results.py sources.json requirements.txt \
+                  data/subscriptions/sources_tg/ data/proxies/links.txt cidrlist \
+                  send_results.py data/subscriptions/sources.json requirements.txt \
                   filter_cidr.py strip_comments.py notworkers_sqlite/ lib/ || true
           git diff --staged --quiet && echo "No changes" && exit 0
           LIVE=$(wc -l < configs/available 2>/dev/null || echo 0)

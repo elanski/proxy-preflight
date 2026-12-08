@@ -5,11 +5,11 @@ Harvest CYBERPORTAL (warp-gen.cyb-portal.org) CP-* packs into local normalized l
 
 Why: the packs are plain-text subscriptions, but a few of them are HTML-escaped
 (&amp; instead of &) and the repo's merge step only keeps VLESS+Reality+XTLS-Vision
-and hysteria2/hy2. This script does both jobs before links.txt/file:// is read.
+and hysteria2/hy2. This script does both jobs before data/proxies/links.txt/file:// is read.
 
 Outputs:
   sources_cp/CP-xxx.txt   one normalized key per line (fragment stripped)
-  sources_cp.json         source metadata (id, updated, counts, sha256)
+  data/subscriptions/sources_cp.json         source metadata (id, updated, counts, sha256)
   links_cp.txt            file:// lines for the existing merge step
 
 Usage:
@@ -175,9 +175,9 @@ def main() -> int:
         f.write("\n".join(links_lines) + "\n")
     with open(args.tcp_links_out, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(tcp_links_lines) + "\n")
-    with open("sources_cp.json", "w", encoding="utf-8", newline="\n") as f:
+    with open("data/subscriptions/sources_cp.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(meta, f, ensure_ascii=False, indent=2)
-    print(f"\nTOTAL raw={total_in} kept={total_kept} e2e={total_e2e} tcp={total_tcp} -> {args.out_dir}/, {args.links_out}, {args.tcp_links_out}, sources_cp.json")
+    print(f"\nTOTAL raw={total_in} kept={total_kept} e2e={total_e2e} tcp={total_tcp} -> {args.out_dir}/, {args.links_out}, {args.tcp_links_out}, data/subscriptions/sources_cp.json")
     return 0
 
 

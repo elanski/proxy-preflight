@@ -60,7 +60,7 @@ def main():
         r = requests.post(
             f"https://api.telegram.org/bot{BOT_TOKEN}/sendDocument",
             data={"chat_id": CHAT_ID, "caption": caption, "parse_mode": "HTML"},
-            files={"document": ("proxies_live.txt", f, "text/plain")},
+            files={"document": ("data/proxies/proxies_live.txt", f, "text/plain")},
         )
     r.raise_for_status()
     print(f"Sent file with {live} live proxies")

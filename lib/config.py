@@ -42,7 +42,7 @@ def _env_bool(key: str, default: bool) -> bool:
 
 # Основные настройки
 MODE = (_env("MODE", "single").strip().lower() or "single")
-LINKS_FILE = _env("LINKS_FILE", "links.txt")
+LINKS_FILE = _env("LINKS_FILE", "data/proxies/links.txt")
 DEFAULT_LIST_URL = _env("DEFAULT_LIST_URL", "https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/cidr")
 OUTPUT_FILE = _env("OUTPUT_FILE", "available")
 # Директория для сохранения результатов проверки (txt, top100)

@@ -11,7 +11,7 @@ xray-проверкой VLESS/VMess/Hysteria подписок (`check-proxies.ym
 2. Бинарник читает `proxy-scraper-checker/config.toml` (~50 публичных источников)
    и проверяет каждый прокси полной загрузкой `https://ipv4.icanhazip.com`.
    Прокси, который conectится, но не отдаёт весь ответ в timeout, отбрасывается.
-3. Результат — `http_socks_verified.txt` в корне репо (строки вида
+3. Результат — `data/proxies/http_socks_verified.txt` в корне репо (строки вида
    `http://host:port`, `socks5://user:pass@host:port`), коммитится ботом.
 4. Оттуда список вручную грузится на Deca2.
 

@@ -70,13 +70,13 @@ jobs:
           async def scrape():
               client = TelegramClient(StringSession(SESSION), API_ID, API_HASH)
               await client.start()
-              os.makedirs('sources_tg', exist_ok=True)
+              os.makedirs('data/subscriptions/sources_tg', exist_ok=True)
               for channel in CHANNELS:
                   configs = set()
                   try:
                       async for msg in client.iter_messages(channel, limit=500):
                           configs |= extract(msg)
-                      with open(f'sources_tg/{channel}.txt', 'w') as f:
+                      with open(f'data/subscriptions/sources_tg/{channel}.txt', 'w') as f:
                           f.write('\n'.join(sorted(configs)))
                       print(f'{channel}: {len(configs)} configs')
                   except Exception as e:
@@ -85,20 +85,20 @@ jobs:
           asyncio.run(scrape())
           "
 
-      - name: Add TG channel files to links.txt
+      - name: Add TG channel files to data/proxies/links.txt
         run: |
           python3 -c "
           import os, glob
-          tg_files = glob.glob('sources_tg/*.txt')
+          tg_files = glob.glob('data/subscriptions/sources_tg/*.txt')
           if not tg_files:
               print('No TG source files found')
               exit(0)
-          with open('links.txt', 'a') as out:
+          with open('data/proxies/links.txt', 'a') as out:
               out.write('\n# === telegram_channels ===\n')
               for fname in sorted(tg_files):
                   abs_path = os.path.abspath(fname)
                   out.write('file://' + abs_path + '\n')
-          print('Added ' + str(len(tg_files)) + ' TG channel files to links.txt')
+          print('Added ' + str(len(tg_files)) + ' TG channel files to data/proxies/links.txt')
           "
 
       - name: Collect VLESS+Reality+XTLS-Vision proxies (no check)
@@ -140,7 +140,7 @@ jobs:
 
           import urllib.request
           proxies, seen = [], set()
-          with open('links.txt') as f:
+          with open('data/proxies/links.txt') as f:
               urls = [l.strip() for l in f if l.strip() and not l.startswith('#')]
 
           for url in urls:
@@ -167,17 +167,17 @@ jobs:
           vless_count = sum(1 for p in proxies if p.startswith('vless://'))
           hy2_count = sum(1 for p in proxies if p.startswith('hysteria2://') or p.startswith('hy2://'))
           os.makedirs('configs', exist_ok=True)
-          with open('configs/VLESS+Reality+XTLS', 'w') as f:
+          with open('data/proxies/VLESS+Reality+XTLS', 'w') as f:
               f.write('\n'.join(proxies))
-          print('Collected ' + str(len(proxies)) + ' proxies -> configs/VLESS+Reality+XTLS (vless=' + str(vless_count) + ' hy2=' + str(hy2_count) + ')')
+          print('Collected ' + str(len(proxies)) + ' proxies -> data/proxies/VLESS+Reality+XTLS (vless=' + str(vless_count) + ' hy2=' + str(hy2_count) + ')')
           "
 
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "configs/VLESS+Reality+XTLS" sources_tg/ links.txt || true
+          git add "data/proxies/VLESS+Reality+XTLS" data/subscriptions/sources_tg/ data/proxies/links.txt || true
           git diff --staged --quiet && echo "No changes" && exit 0
-          TOTAL=$(wc -l < "configs/VLESS+Reality+XTLS" 2>/dev/null || echo 0)
+          TOTAL=$(wc -l < "data/proxies/VLESS+Reality+XTLS" 2>/dev/null || echo 0)
           git commit -m "chore: collected ${TOTAL} VLESS+Reality+Vision proxies (no check)"
           git push || { git pull --rebase --autostash -q origin main && git push; }
