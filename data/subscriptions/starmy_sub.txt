@@ -1,0 +1,4 @@
+# starmy.store subscription (new list)
+# Decoded from a happ://crypt5 link.
+# Default fetch returns a base64 vless list; a Clash client UA returns a Clash YAML.
+https://sub.starmy.store/api/sub/Gu5MD54f2Ve1uLGe
