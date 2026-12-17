@@ -33,7 +33,11 @@ try:
     import yaml  # type: ignore
 except Exception:
     # В случае отсутствия модулей — попытаемся установить на лету
-    subprocess.run([sys.executable, "-m", "pip", "install", "requests", "pyyaml"], check=False)
+    req_file = Path(__file__).parent / "requirements.txt"
+    if req_file.exists():
+        subprocess.run([sys.executable, "-m", "pip", "install", "-r", str(req_file)], check=False)
+    else:
+        subprocess.run([sys.executable, "-m", "pip", "install", "requests", "pyyaml"], check=False)
     import requests  # type: ignore
     import yaml  # type: ignore
 
@@ -75,28 +79,119 @@ def _maybe_b64_decode(content: bytes) -> str | None:
     return None
 
 
+def _yaml_proxy_to_link(it: dict) -> str | None:
+    import json
+    from urllib.parse import quote, urlencode
+
+    ptype = str(it.get("type") or "").lower()
+    server = it.get("server") or it.get("address")
+    port = it.get("port")
+    name = str(it.get("name") or "")
+    if not server or port is None:
+        return None
+    network = str(it.get("network") or "tcp")
+    security = str(it.get("security") or "none")
+    sni = str(it.get("sni") or it.get("server-name") or "")
+    fp = str(it.get("client-fingerprint") or it.get("fp") or "")
+
+    if ptype == "vless":
+        uuid = str(it.get("uuid") or it.get("id") or "")
+        if not uuid:
+            return None
+        params = {
+            "encryption": "none",
+            "type": network,
+            "security": security,
+            "sni": sni,
+            "fp": fp,
+            "pbk": str(it.get("public-key") or it.get("pbk") or ""),
+            "sid": str(it.get("sid") or ""),
+            "spx": str(it.get("spx") or ""),
+            "flow": str(it.get("flow") or ""),
+            "packet-encoding": str(it.get("packet-encoding") or ""),
+        }
+        query = urlencode({k: v for k, v in params.items() if v not in ("", None)})
+        return f"vless://{uuid}@{server}:{port}?{query}#{quote(name)}"
+
+    if ptype == "vmess":
+        uuid = str(it.get("uuid") or it.get("id") or "")
+        if not uuid:
+            return None
+        obj = {
+            "v": "2", "ps": name, "add": str(server), "port": str(port),
+            "id": uuid, "aid": "0", "scy": "auto", "net": network,
+            "type": "none", "host": "", "path": "",
+            "tls": security if security not in ("", "none") else "",
+            "sni": sni, "fp": fp,
+        }
+        blob = json.dumps(obj, separators=(",", ":"), ensure_ascii=False).encode()
+        return "vmess://" + base64.b64encode(blob).decode()
+
+    if ptype == "trojan":
+        password = str(it.get("password") or "")
+        if not password:
+            return None
+        params = {
+            "security": security if security not in ("", "none") else "tls",
+            "sni": sni,
+            "type": network,
+        }
+        query = urlencode({k: v for k, v in params.items() if v not in ("", None)})
+        return f"trojan://{quote(password, safe='')}@{server}:{port}?{query}#{quote(name)}"
+
+    if ptype in ("ss", "shadowsocks"):
+        method = str(it.get("cipher") or it.get("method") or "")
+        password = str(it.get("password") or "")
+        if not method or not password:
+            return None
+        creds = base64.b64encode(f"{method}:{password}".encode()).decode()
+        return f"ss://{creds}@{server}:{port}#{quote(name)}"
+
+    if ptype in ("hysteria2", "hy2"):
+        password = str(it.get("password") or "")
+        if not password:
+            return None
+        params = {
+            "security": security if security not in ("", "none") else "tls",
+            "sni": sni,
+            "type": network,
+        }
+        query = urlencode({k: v for k, v in params.items() if v not in ("", None)})
+        return f"hysteria2://{quote(password, safe='')}@{server}:{port}?{query}#{quote(name)}"
+
+    if ptype == "hysteria":
+        password = str(it.get("password") or "")
+        if not password:
+            return None
+        params = {
+            "security": security if security not in ("", "none") else "tls",
+            "sni": sni,
+            "type": network,
+        }
+        query = urlencode({k: v for k, v in params.items() if v not in ("", None)})
+        return f"hysteria://{quote(password, safe='')}@{server}:{port}?{query}#{quote(name)}"
+
+    return None
+
+
 def _extract_from_yaml(text: str) -> List[str]:
     try:
         data = yaml.safe_load(text)
     except Exception:
         return []
-    res: List[str] = []
-    if isinstance(data, dict) and "proxies" in data and isinstance(data["proxies"], list):
-        for it in data["proxies"]:
-            if not isinstance(it, dict):
-                continue
-            # Попробуем восстановить ссылку через тип/поля — минимально: name/server/port/protocol
-            t = (it.get("type") or "").lower()
-            server = it.get("server") or it.get("address")
-            port = it.get("port")
-            if not (t and server and port):
-                continue
-            if t in ("vless", "vmess", "trojan", "ss"):
-                # Нормальная сборка из yaml потребует полного набора полей. Здесь проще пропускаем —
-                # большинство подписок в итоге base64/плоский список, yaml реже.
-                # В таком случае не извлекаем из yaml, чтобы не ошибиться.
-                pass
-    return res
+    if not isinstance(data, dict):
+        return []
+    items = data.get("proxies")
+    if not isinstance(items, list):
+        return []
+    out: List[str] = []
+    for it in items:
+        if not isinstance(it, dict):
+            continue
+        link = _yaml_proxy_to_link(it)
+        if link:
+            out.append(link)
+    return out
 
 
 def _extract_links(text: str) -> List[str]:
