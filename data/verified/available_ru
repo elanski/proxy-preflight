@@ -1,10 +1,13 @@
-# Proxy preflight — 8 live / 8000 total (xray E2E)
-# Updated: 2026-12-19 17:47 UTC
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#@OutlineReleasedKey
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?headerType=none&encryption=none&sni=dc1.evilnet.lat#@OutlineReleasedKey
+# Proxy preflight — 11 live / 8000 total (xray E2E)
+# Updated: 2026-12-19 21:36 UTC
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?insecure=1&sni=dc1.evilnet.lat#%5BOpenRay%5D%20%F0%9F%8C%90XX-1981
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#@OutlineReleasedKey
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat&insecure=1#@V2ray_Collector
 hy2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@sing-vlh.w-mebel.pro:443?sni=hy-direct-sg.w-mebel.pro#%5BOpenRay%5D%20%F0%9F%8C%90XX-2054
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp&fp=edge#%5BOpenRay%5D%20%F0%9F%8C%90XX-517
-vless://1ea86880-a42a-4aa5-a8c7-7365596ce932@gormesabzi.jafarghasemiturkk.ir:8080?flow=xtls-rprx-vision&fp=chrome&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&security=reality&sid=02b5f434b264&sni=beta.www.cloudflare.com&spx=%2F7b6a8482db13233&support-x25519mlkem768=true#%F0%9F%87%A9%F0%9F%87%AA%20Germany-7942
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?security=reality&encryption=none&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cdn-usa.peregrine-sub.net&sid=9b4f3c3936a17085#REALITY|NL🇳🇱
+hysteria2://sOiWCQ2AdIV0OWNuqQVyWp4JZnRxdyLROSjX@faq.wwwinternetvideo.click:443?insecure=1&sni=cabinet.wwwinternetvideo.click#🇺🇸 78 - US - Hysteria2/QUIC - 443
+vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com/?&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#Tel@V2ray_confiig
+vless://3ad1cb13-6d2b-43c2-a1e2-0173acd0aef0@twzl05.koumixp.com:5402?flow=xtls-rprx-vision&fp=chrome&pbk=uz2lHr8KIye1bWiSb8S3gTql9377VNX3_3e5QNQRLmU&security=reality&sid=9b69e381f5f07d&sni=dl.google.com&type=tcp#%5BAu1rxx%5D%20vless-2189471942
+vless://1faf34a0-4182-73c4-9db7-545d5ed49723@leviko-de8619.shopingggg.ir:443?security=reality&encryption=none&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=usw.org&sid=3c49&host=/?Telegram#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🃏
+vless://01717139-0d84-43c7-943e-11e57c477eb0@welcome.klikvps.ru:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=welcome.klikvps.ru&fp=qq&pbk=m6X2_QbKUWAY1tIMWDJoqauPMTFG7FudYL4hG2sp7XU&sid=b878ae6472188818&spx=%2F#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20-%2095.85.226.142%20-%20By%20q31r
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?type=tcp&security=reality&sni=cdn-usa.peregrine-sub.net&fp=firefox&flow=xtls-rprx-vision&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&sid=9b4f3c3936a17085#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands-2821
