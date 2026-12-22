@@ -1,18 +1,8 @@
-# Proxy preflight — 16 live / 8000 total (xray E2E)
-# Updated: 2026-12-22 07:42 UTC
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#V2ray_official-1902
-hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?sni=hysteria.udpgw.com&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#%5BOpenRay%5D%20%F0%9F%8C%90XX-1486
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#V2ray_official-245
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.215.132.7:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#@V2ray_Collector
-hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443?insecure=1&sni=fin14qr.wwwinternetvideo.click#🇩🇪 23 - DE - Hysteria2/QUIC - 443
-hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@ffc60249-t53wg0-t92wi1-1qkeg.hk2.hyhuawei.com:443/?insecure=1&sni=ffc60249-t53wg0-t92wi1-1qkeg.hk2.hyhuawei.com#%F0%9F%A5%9081@oneclickvpnkeys`
-hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20HY2%20%7C%2010981
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&fp=safari&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp#%5BOpenRay%5D%20%F0%9F%8C%90XX-1665
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-de0884.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel-@ProxyMtAlpha🎰 1
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-be5155.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@V2ray_Alpha🥣 2
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-it2833.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@meliproxyy
-vless://4daa93ef-a99d-4965-af8c-adaa39602390@ona.cryo-networks.com:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&security=reality&sid=eb11f7630faaaf60&sni=graphs.4cdn.de&type=tcp#🇫🇮13
-vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=chrome&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&packetEncoding=xudp#%5BOpenRay%5D%20%F0%9F%8C%90XX-1336
-vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#%5BOpenRay%5D%20%F0%9F%8C%90XX-180
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.222.203.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#MTMVPN-303
+# Proxy preflight — 6 live / 8000 total (xray E2E)
+# Updated: 2026-12-22 16:26 UTC
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#@OutlineReleasedKey
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat&insecure=1#@V2ray_Collector
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
+hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@pixelcast.wwwinternetvideo.click:443?insecure=1&sni=pixelcast.wwwinternetvideo.click#🇩🇪 6 - DE - Hysteria2/QUIC - 443
+hysteria2://umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx@de.1.22.washing.help:443?insecure=1&sni=germany1.h2corp.local#🇦🇺 114 - AU - Hysteria2/QUIC - 443
