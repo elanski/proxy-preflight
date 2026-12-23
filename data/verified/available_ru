@@ -1,6 +1,7 @@
-# Proxy preflight — 4 live / 8000 total (xray E2E)
-# Updated: 2026-12-23 18:27 UTC
+# Proxy preflight — 5 live / 8000 total (xray E2E)
+# Updated: 2026-12-23 23:46 UTC
 hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?insecure=1&sni=dc1.evilnet.lat#%5BOpenRay%5D%20%F0%9F%8C%90XX-1981
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat&insecure=1#@V2ray_Collector
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#@OutlineReleasedKey
-hy2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@sing-vlh.w-mebel.pro:443?sni=hy-direct-sg.w-mebel.pro#%5BOpenRay%5D%20%F0%9F%8C%90XX-2054
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?headerType=none&encryption=none&sni=dc1.evilnet.lat#@OutlineReleasedKey
+hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?sni=hysteria.udpgw.com&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#%5BOpenRay%5D%20%F0%9F%8C%90XX-1486
+hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@ffc60249-t53wg0-t92wi1-1qkeg.hk2.hyhuawei.com:443/?insecure=1&sni=ffc60249-t53wg0-t92wi1-1qkeg.hk2.hyhuawei.com#%F0%9F%A5%9081@oneclickvpnkeys`
+hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3495.de2-vk6.wcloud.su:443?sni=cli3495.de2-vk6.wcloud.su#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20HYSTERIA2%20%7C%206259
