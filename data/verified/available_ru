@@ -1,7 +1,19 @@
-# Proxy preflight — 5 live / 8000 total (xray E2E)
-# Updated: 2026-12-25 01:56 UTC
-hysteria2://umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx@de.1.22.washing.help:443?insecure=1&sni=germany1.h2corp.local#🇦🇺 96 - AU - Hysteria2/QUIC - 443
+# Proxy preflight — 17 live / 32482 total (xray E2E)
+# Updated: 2026-12-25 04:40 UTC
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#@OutlineReleasedKey
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat&insecure=1#@V2ray_Collector
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#@V2ray_Collector
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?headerType=none&encryption=none&sni=dc1.evilnet.lat#@OutlineReleasedKey
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?insecure=1&sni=dc1.evilnet.lat#%5BOpenRay%5D%20%F0%9F%8C%90XX-1981
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#@OutlineReleasedKey
+hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?sni=hysteria.udpgw.com&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#%5BOpenRay%5D%20%F0%9F%8C%90XX-1486
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=se-reserv.alderfield.apruxdomain.xyz#@OutlineReleasedKey
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ex.physics.rest:443?alpn=h3&fp=firefox&sni=ex.physics.rest#@V2ray_Collector
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#@V2ray_Collector
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
 hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@pixelcast.wwwinternetvideo.click:443?insecure=1&sni=pixelcast.wwwinternetvideo.click#🇩🇪 6 - DE - Hysteria2/QUIC - 443
+hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443?insecure=1&sni=fin14qr.wwwinternetvideo.click#🇩🇪 9 - DE - Hysteria2/QUIC - 443
+hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@ffc60249-t53wg0-t92wi1-1qkeg.hk2.hyhuawei.com:443/?insecure=1&sni=ffc60249-t53wg0-t92wi1-1qkeg.hk2.hyhuawei.com#%F0%9F%A5%9081@oneclickvpnkeys`
 hy2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@sing-vlh.w-mebel.pro:443?sni=hy-direct-sg.w-mebel.pro#%5BOpenRay%5D%20%F0%9F%8C%90XX-2054
-hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?sni=de-tg.fastlanehosting.ru#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20HYSTERIA2%20%7C%204102
