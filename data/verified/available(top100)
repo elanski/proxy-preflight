@@ -1,31 +1,17 @@
-# Proxy preflight — 29 live / 8000 total (xray E2E)
-# Updated: 2026-12-28 08:51 UTC
-hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#@V2ray_Collector
-hy2://gf1%3Agfhysteria2024@66.94.121.46:443?insecure=1&sni=vk.com#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1644
-hy2://HowdyHysteria2023w0W@51.15.19.206:8443?sni=hysteria.udpgw.com&path=%2f&obfs=salamander&obfs-password=HysteriaHowdy&allow_insecure=1#%f0%9f%87%b3%f0%9f%87%b1%20NL%202
-hy2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.co#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-159
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=speedtest.tinkoff.ru#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-153
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat%2Cnl#%5BOpenRay%5D%20%F0%9F%87%AA%F0%9F%87%B8ES-35
-hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.32:443?sni=netherlands.b240i4.apruxdomain.site#@V2ray_Collector
+# Proxy preflight — 15 live / 8000 total (xray E2E)
+# Updated: 2026-12-28 19:43 UTC
+hysteria2://VB92_Ka9qwef143K_L23K1hz3_bF_Hz62uT_Bn1_sC@82.38.60.15:8443?insecure=1&sni=hopp-us.yyuyy.com#🇺🇸 41 - US - Hysteria2/QUIC - 8443
+hysteria2://f02a875a-844b-44ed-9052-fb122ad88473@74.0.60.46:443/?sni=nld3.pink-service.ru#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1317
+hy2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?insecure=1&sni=www.bing.com#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-157
+hysteria2://gf1%3Agfhysteria2024@66.94.121.46:443?insecure=1&sni=66.94.121.46#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1621
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=t.me#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-171
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?sni=hysteria.udpgw.co&path=/&obfs=salamander&obfs-password=HysteriaHowdy&allow_insecure=1#🇳🇱252943 | ⚡️Telegram = t.me/SOSkeyNET
+hy2://HowdyHysteria2023w0W@51.15.19.206:8443?sni=vkvd127.mycdn.me&path=%2f&obfs=salamander&obfs-password=HysteriaHowdy&allow_insecure=1#%f0%9f%87%b3%f0%9f%87%b1%20NL%204
 hy2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.com#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-93
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat#%5BOpenRay%5D%20%F0%9F%87%AA%F0%9F%87%B8ES-40
-hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%AA%B417@oneclickvpnkeys
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?sni=hysteria.udpgw.com&path=%2f&obfs=salamander&obfs-password=HysteriaHowdy&allow_insecure=1#🇳🇱 32 - NL - Hysteria2/QUIC/OBFS - 8443
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443/?sni=dc1.evilnet.lat#@OutlineReleasedKey
-hysteria2://gf1:gfhysteria2024@66.94.121.46:443?insecure=1&sni=66.94.121.46#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1915
-hysteria2://gf1:gfhysteria2024@66.94.121.46:443?insecure=1&sni=www.broadcom.com#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-917
-hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?sni=8.209.247.109&path=%2f&allow_insecure=1#%f0%9f%87%af%f0%9f%87%b5%20JP%2064
-hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.143.105:443?fp=firefox&sni=se-reserv.alderfield.apruxdomain.xyz#@V2ray_Collector
-hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-8
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?security=tls&sni=css.rbxcdn.com&alpn=h3&insecure=1#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-6
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#@OutlineReleasedKey
+hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.32:443?sni=netherlands.b240i4.apruxdomain.site#@V2ray_Collector
+hysteria2://eb2c21bf-ac84-442e-8869-c0f208ef9a4c@135.126.18.11:8443?sni=fr.static-s3.org#%F0%9F%87%AB%F0%9F%87%B7FR_3%7C1.8MB/s
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=www.amazon.com#%5BOpenRay%5D%20%F0%9F%87%B7%F0%9F%87%B4RO-3
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?insecure=1&sni=dc1.evilnet.lat#%5BOpenRay%5D%20%F0%9F%8C%90XX-2436
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=se-reserv.alderfield.apruxdomain.xyz#@OutlineReleasedKey
-hy2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%5BOpenRay%5D%20%F0%9F%87%A6%F0%9F%87%BAAU-6
-hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@pixelcast.wwwinternetvideo.click:443?insecure=1&sni=pixelcast.wwwinternetvideo.click#🇩🇪 7 - DE - Hysteria2/QUIC - 443
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#@OutlineReleasedKey
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f&allow_insecure=1#@V2ray_Collector
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#@OutlineReleasedKey
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
+hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?security=tls&sni=8.209.247.109&alpn=h3&insecure=1#%5BOpenRay%5D%20%F0%9F%87%AF%F0%9F%87%B5JP-86
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%B8%F0%9F%87%ACSG-92
 hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#%f0%9f%87%b8%f0%9f%87%ac%20SG%2022
