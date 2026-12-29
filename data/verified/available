@@ -1,17 +1,26 @@
-# Proxy preflight — 15 live / 8000 total (xray E2E)
-# Updated: 2026-12-28 19:43 UTC
-hysteria2://VB92_Ka9qwef143K_L23K1hz3_bF_Hz62uT_Bn1_sC@82.38.60.15:8443?insecure=1&sni=hopp-us.yyuyy.com#🌐 verified · proxy-preflight
-hysteria2://f02a875a-844b-44ed-9052-fb122ad88473@74.0.60.46:443/?sni=nld3.pink-service.ru#🌐 verified · proxy-preflight
-hy2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?insecure=1&sni=www.bing.com#🌐 verified · proxy-preflight
-hysteria2://gf1%3Agfhysteria2024@66.94.121.46:443?insecure=1&sni=66.94.121.46#🌐 verified · proxy-preflight
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=t.me#🌐 verified · proxy-preflight
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?sni=hysteria.udpgw.co&path=/&obfs=salamander&obfs-password=HysteriaHowdy&allow_insecure=1#🌐 verified · proxy-preflight
-hy2://HowdyHysteria2023w0W@51.15.19.206:8443?sni=vkvd127.mycdn.me&path=%2f&obfs=salamander&obfs-password=HysteriaHowdy&allow_insecure=1#🌐 verified · proxy-preflight
+# Proxy preflight — 24 live / 8000 total (xray E2E)
+# Updated: 2026-12-29 02:58 UTC
 hy2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.com#🌐 verified · proxy-preflight
-hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.32:443?sni=netherlands.b240i4.apruxdomain.site#🌐 verified · proxy-preflight
-hysteria2://eb2c21bf-ac84-442e-8869-c0f208ef9a4c@135.126.18.11:8443?sni=fr.static-s3.org#🌐 verified · proxy-preflight
-hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=www.amazon.com#🌐 verified · proxy-preflight
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=se-reserv.alderfield.apruxdomain.xyz#🌐 verified · proxy-preflight
-hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?security=tls&sni=8.209.247.109&alpn=h3&insecure=1#🌐 verified · proxy-preflight
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#🌐 verified · proxy-preflight
-hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#🌐 verified · proxy-preflight
+hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru&path=%2f&allow_insecure=1#🌐 verified · proxy-preflight
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=google.com#🌐 verified · proxy-preflight
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443/?sni=t.me&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#🌐 verified · proxy-preflight
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=www.linux.com#🌐 verified · proxy-preflight
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=t.me#🌐 verified · proxy-preflight
+hy2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.co#🌐 verified · proxy-preflight
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#🌐 verified · proxy-preflight
+hysteria2://CnVfXXvMzh@72.56.92.120:443?insecure=1&sni=hys13.wba-pn.ru#🌐 verified · proxy-preflight
+hysteria2://dongtaiwang.com@62.210.124.146:22000?security=tls&insecure=1&sni=www.microsoft.com#🌐 verified · proxy-preflight
+hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?sni=8.209.247.109&path=%2f&allow_insecure=1#🌐 verified · proxy-preflight
+hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1#🌐 verified · proxy-preflight
+hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1&sni=8.209.247.109%22#🌐 verified · proxy-preflight
+hysteria2://gf1:gfhysteria2024@185.156.44.99:443/?insecure=1&sni=www.amazon.com#🌐 verified · proxy-preflight
+hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?allowInsecure=1&sni=css.rbxcdn.com&upmbps=10&insecure=1&type=tcp&downmbps=50&nonce=e98RZ2Wn&_t=227da4f0#🌐 verified · proxy-preflight
+hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?sni=bing.com&path=%2f&allow_insecure=1#🌐 verified · proxy-preflight
+hysteria2://bdd1de3a-e448-446c-9c4b-b454855e127f@141.105.66.189:443/?insecure=1&sni=live.ok.ru#🌐 verified · proxy-preflight
+hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=google.com#🌐 verified · proxy-preflight
+hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#🌐 verified · proxy-preflight
+hysteria2://1798670539@84.38.185.57:443?sni=nl3.lumacache.com&obfs=salamander&obfs-password=9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f#🌐 verified · proxy-preflight
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#🌐 verified · proxy-preflight
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&security=tls&sni=app.streamru30.net#🌐 verified · proxy-preflight
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#🌐 verified · proxy-preflight
+hysteria2://sOiWCQ2AdIV0OWNuqQVyWp4JZnRxdyLROSjX@faq.wwwinternetvideo.click:443?insecure=1&sni=cabinet.wwwinternetvideo.click#🌐 verified · proxy-preflight
