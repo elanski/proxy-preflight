@@ -1,6 +1,8 @@
-# Proxy preflight — CP RU + main RU — 4 live (CP priority, dedup by endpoint)
-# Updated: 2027-01-01 17:18 UTC
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls
+# Proxy preflight — CP RU + main RU — 6 live (CP priority, dedup by endpoint)
+# Updated: 2027-01-02 00:12 UTC
 hysteria2://wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-@yukari.leeinx.com:443?insecure=1&sni=yukari.leeinx.com&obfs=salamander&obfs-password=salamander
 hysteria2://wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-@yukari.leeinx.com:443?insecure=1&sni=yukari.leeinx.com&obfs=salamander&obfs-password=BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC
-hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?sni=hysteria.udpgw.com&obfs=salamander&obfs-password=HysteriaHowdy&insecure=1#%5BOpenRay%5D%20%F0%9F%8C%90XX-1558
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls
+hysteria2://umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx@de.1.22.washing.help:443?insecure=1&sni=germany1.h2corp.local#🇦🇺 105 - AU - Hysteria2/QUIC - 443
+hy2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?obfs=salamander&obfs-password=HysteriaHowdy&insecure=1&sni=sni-here.com%2523#%5BOpenRay%5D%20%F0%9F%8C%90XX-1652
+hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@pixelcast.wwwinternetvideo.click:443?insecure=1&sni=pixelcast.wwwinternetvideo.click#🇩🇪 5 - DE - Hysteria2/QUIC - 443
